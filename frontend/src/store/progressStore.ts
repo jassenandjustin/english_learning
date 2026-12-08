@@ -10,6 +10,8 @@ const TASK_TEMPLATE: Omit<TaskItem, 'id'>[] = [
   { type: 'word_game',   title: '选词游戏', description: '听音选词大挑战',     status: 'pending', stars: 2 },
 ]
 const TODAY_TOTAL = 10
+const VALID_TYPES = new Set(TASK_TEMPLATE.map(t => t.type))
+const SCHEMA_VERSION = 2
 
 /** 本地日期字符串 YYYY-MM-DD（按本地时区）。 */
 export function dateStr(d: Date = new Date()): string {
@@ -156,6 +158,56 @@ export const useProgressStore = create<ProgressState>()(
         }))
       },
     }),
-    { name: 'elk-progress' },
+    {
+      name: 'elk-progress',
+      version: SCHEMA_VERSION,
+      // 旧版本（任务模板含 exercise 等已废弃类型）→ 迁移到新模板
+      migrate: (persisted: unknown, version: number) => {
+        if (!persisted || typeof persisted !== 'object') return persisted as never
+        if (version >= SCHEMA_VERSION) return persisted as never
+
+        type Legacy = {
+          data?: Record<string, {
+            today?: { items?: { type?: string }[] }
+            history?: unknown[]
+            totalStars?: number
+          }>
+          activeChildId?: string | null
+        }
+        const old = persisted as Legacy
+        const data: Record<string, ChildProgress> = {}
+
+        for (const [childId, cp] of Object.entries(old.data ?? {})) {
+          const items = cp?.today?.items ?? []
+          const history = (cp?.history ?? []) as DayRecord[]
+          // 只要当天任务里还有已废弃/未知的类型，就用新模板重开当天任务
+          const hasStaleItem = items.some(i => !i?.type || !VALID_TYPES.has(i.type as never))
+          let today = cp?.today as unknown as TodayTask | undefined
+
+          if (hasStaleItem || !today || !Array.isArray(today.items)) {
+            // 旧当天的已赚星星不丢：并入历史记录
+            if (today?.date && (today.earnedStars ?? 0) > 0) {
+              const kept = history.filter(h => h.date !== today!.date)
+              kept.push({
+                date: today.date,
+                earnedStars: today.earnedStars ?? 0,
+                totalStars: today.totalStars ?? TODAY_TOTAL,
+              })
+              history.length = 0
+              history.push(...kept)
+            }
+            today = freshToday()
+          }
+
+          data[childId] = {
+            today,
+            history,
+            totalStars: cp?.totalStars ?? 0,
+          }
+        }
+
+        return { data, activeChildId: old.activeChildId ?? null }
+      },
+    },
   ),
 )

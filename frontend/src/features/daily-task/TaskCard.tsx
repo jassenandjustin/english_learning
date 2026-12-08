@@ -8,13 +8,20 @@ export const TASK_TYPE_CONFIG: Record<TaskItemType, { icon: string; label: strin
   word_game:   { icon: '🎯', label: '选词游戏', route: '/games/word',        color: 'bg-yellow-100 border-yellow-300' },
 }
 
+// 未知/已废弃任务类型的兜底配置，避免旧缓存导致整页白屏
+const FALLBACK_CONFIG = { icon: '📌', label: '学习任务', route: '/home', color: 'bg-gray-100 border-gray-300' }
+
+export function taskConfigOf(type: TaskItemType) {
+  return TASK_TYPE_CONFIG[type] ?? FALLBACK_CONFIG
+}
+
 interface TaskCardProps {
   item: TaskItem
   onStart: () => void
 }
 
 export function TaskCard({ item, onStart }: TaskCardProps) {
-  const cfg = TASK_TYPE_CONFIG[item.type]
+  const cfg = taskConfigOf(item.type)
   return (
     <div className={`rounded-3xl border-2 p-5 transition-all ${cfg.color} ${item.status === 'completed' ? 'opacity-60' : 'shadow-md'}`}>
       <div className="flex items-center gap-4">

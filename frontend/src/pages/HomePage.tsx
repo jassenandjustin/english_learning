@@ -8,7 +8,7 @@ import { unitMeta } from '@/data/units'
 import type { TaskItem } from '@/types'
 import { KidLayout } from '@/components/layout/KidLayout'
 import { ProgressBar } from '@/components/ui/ProgressBar'
-import { TaskCard, TASK_TYPE_CONFIG } from '@/features/daily-task/TaskCard'
+import { TaskCard, taskConfigOf } from '@/features/daily-task/TaskCard'
 
 // sessionStorage key：记录用户已访问过的任务页（返回首页时自动完成）
 const SESSION_KEY = 'elk-task-visited'
@@ -97,7 +97,7 @@ export default function HomePage() {
     if (!visited.includes(item.id)) {
       sessionStorage.setItem(SESSION_KEY, JSON.stringify([...visited, item.id]))
     }
-    navigate(TASK_TYPE_CONFIG[item.type].route)
+    navigate(taskConfigOf(item.type).route)
   }
 
   const switchMonth = (delta: number) => {
