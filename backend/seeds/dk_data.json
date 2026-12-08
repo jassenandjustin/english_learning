@@ -1,0 +1,8970 @@
+{
+  "words": [
+    {
+      "word": "fingers",
+      "translation": "手指",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": "👆"
+    },
+    {
+      "word": "thumb",
+      "translation": "拇指",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "👍"
+    },
+    {
+      "word": "foot",
+      "translation": "脚",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🦶"
+    },
+    {
+      "word": "leg",
+      "translation": "腿",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🦵"
+    },
+    {
+      "word": "toes",
+      "translation": "脚趾",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🦶"
+    },
+    {
+      "word": "bottom",
+      "translation": "屁股",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "🍑"
+    },
+    {
+      "word": "back",
+      "translation": "背部",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🔙"
+    },
+    {
+      "word": "chest",
+      "translation": "胸部",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "🫁"
+    },
+    {
+      "word": "mouth",
+      "translation": "嘴",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "👄"
+    },
+    {
+      "word": "teeth",
+      "translation": "牙齿",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "🦷"
+    },
+    {
+      "word": "nose",
+      "translation": "鼻子",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "👃"
+    },
+    {
+      "word": "arm",
+      "translation": "手臂",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "💪"
+    },
+    {
+      "word": "neck",
+      "translation": "颈部",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "👤"
+    },
+    {
+      "word": "eye",
+      "translation": "眼睛",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "👁️"
+    },
+    {
+      "word": "ear",
+      "translation": "耳朵",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "👂"
+    },
+    {
+      "word": "face",
+      "translation": "脸",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "😀"
+    },
+    {
+      "word": "head",
+      "translation": "头",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🙂"
+    },
+    {
+      "word": "soap",
+      "translation": "香皂",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🧼"
+    },
+    {
+      "word": "tissues",
+      "translation": "纸巾",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": "🧻"
+    },
+    {
+      "word": "shampoo",
+      "translation": "洗发水",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": "🧴"
+    },
+    {
+      "word": "sunblock",
+      "translation": "防晒霜",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": "🧴"
+    },
+    {
+      "word": "toothbrush",
+      "translation": "牙刷",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": "🪥"
+    },
+    {
+      "word": "hairbrush",
+      "translation": "梳子",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": "🪮"
+    },
+    {
+      "word": "hands",
+      "translation": "手",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "✋"
+    },
+    {
+      "word": "hair",
+      "translation": "头发",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "💇"
+    },
+    {
+      "word": "touching",
+      "translation": "触摸",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "seeing",
+      "translation": "视觉",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hearing",
+      "translation": "听觉",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tasting",
+      "translation": "味觉",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "smelling",
+      "translation": "嗅觉",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "listen",
+      "translation": "听",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sit",
+      "translation": "坐",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "walk",
+      "translation": "走",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "laugh",
+      "translation": "笑",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "stand",
+      "translation": "站",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "jump",
+      "translation": "跳",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "balance",
+      "translation": "平衡",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "stomp",
+      "translation": "跺脚",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bend",
+      "translation": "弯腰",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "roll",
+      "translation": "翻滚",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "talk",
+      "translation": "说话",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dance",
+      "translation": "跳舞",
+      "phonetic": "",
+      "category": "body",
+      "level": 2,
+      "example": "",
+      "emoji": "💃"
+    },
+    {
+      "word": "clap",
+      "translation": "拍手",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wave",
+      "translation": "挥手",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": "🌊"
+    },
+    {
+      "word": "stretch",
+      "translation": "伸展",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hee",
+      "translation": "la",
+      "phonetic": "",
+      "category": "body",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chatter",
+      "translation": "喋喋不休",
+      "phonetic": "",
+      "category": "body",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grandma",
+      "translation": "奶奶",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": "👵"
+    },
+    {
+      "word": "granny",
+      "translation": "奶奶",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grandmother",
+      "translation": "祖母",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gran",
+      "translation": "奶奶",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mommy",
+      "translation": "妈咪",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mother",
+      "translation": "母亲",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mama",
+      "translation": "妈妈",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mom",
+      "translation": "妈妈",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": "👩"
+    },
+    {
+      "word": "dad",
+      "translation": "爸爸",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": "👨"
+    },
+    {
+      "word": "daddy",
+      "translation": "爸爸",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "father",
+      "translation": "父亲",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pa",
+      "translation": "爸爸",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "papa",
+      "translation": "爸爸",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pop",
+      "translation": "爷爷",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "brother",
+      "translation": "兄弟",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": "👦"
+    },
+    {
+      "word": "sister",
+      "translation": "姊妹",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": "👧"
+    },
+    {
+      "word": "baby",
+      "translation": "婴儿",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": "👶"
+    },
+    {
+      "word": "love",
+      "translation": "爱",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "my family",
+      "translation": "我的家人",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "take care of",
+      "translation": "照顾好",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "my little brother",
+      "translation": "我的弟弟",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "child",
+      "translation": "儿童",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": "🧒"
+    },
+    {
+      "word": "nanny",
+      "translation": "保姆",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nana",
+      "translation": "奶奶",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nan",
+      "translation": "奶奶",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ma",
+      "translation": "妈妈",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grandpa",
+      "translation": "爷爷",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": "👴"
+    },
+    {
+      "word": "grandfather",
+      "translation": "爷爷",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grandad",
+      "translation": "爷爷",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grandpop",
+      "translation": "爷爷",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "aunt",
+      "translation": "阿姨",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": "👩"
+    },
+    {
+      "word": "uncle",
+      "translation": "叔叔",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": "🧑"
+    },
+    {
+      "word": "friends",
+      "translation": "朋友",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "word": "twins",
+      "translation": "双胞胎",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pets",
+      "translation": "宠物",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "daughter",
+      "translation": "女儿",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "son",
+      "translation": "儿子",
+      "phonetic": "",
+      "category": "family",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nephew",
+      "translation": "侄子",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "niece",
+      "translation": "侄女",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "my friends",
+      "translation": "我的朋友",
+      "phonetic": "",
+      "category": "family",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "auntie",
+      "translation": "阿姨",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gramps",
+      "translation": "爷爷",
+      "phonetic": "",
+      "category": "family",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "T-shirt",
+      "translation": "T恤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": "🎽"
+    },
+    {
+      "word": "tank top",
+      "translation": "罐顶",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sun hat",
+      "translation": "防晒帽",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "snowflake",
+      "translation": "雪花",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "socks",
+      "translation": "袜子",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "🧦"
+    },
+    {
+      "word": "jeans",
+      "translation": "牛仔裤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "👖"
+    },
+    {
+      "word": "sweater",
+      "translation": "毛衣",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "underpants",
+      "translation": "内裤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tights",
+      "translation": "紧身裤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "watch",
+      "translation": "观看",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "⌚"
+    },
+    {
+      "word": "shorts",
+      "translation": "短裤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "🩳"
+    },
+    {
+      "word": "skirt",
+      "translation": "半身裙",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "👚"
+    },
+    {
+      "word": "sneakers",
+      "translation": "运动鞋",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": "👟"
+    },
+    {
+      "word": "boots",
+      "translation": "靴子",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "🥾"
+    },
+    {
+      "word": "shoes",
+      "translation": "鞋子",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "👟"
+    },
+    {
+      "word": "slippers",
+      "translation": "拖鞋",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "woolen hat",
+      "translation": "毛呢帽子",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gloves",
+      "translation": "手套",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "🧤"
+    },
+    {
+      "word": "scarf",
+      "translation": "围巾",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "🧣"
+    },
+    {
+      "word": "sunglasses",
+      "translation": "太阳镜",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sun",
+      "translation": "太阳",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 1,
+      "example": "",
+      "emoji": "☀️"
+    },
+    {
+      "word": "purse",
+      "translation": "钱包",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "backpack",
+      "translation": "背包",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": "🎒"
+    },
+    {
+      "word": "baseball cap",
+      "translation": "棒球帽",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pajama bottoms",
+      "translation": "睡衣裤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pajama top",
+      "translation": "睡衣上衣",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "swimming shorts",
+      "translation": "游泳短裤",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "goggles",
+      "translation": "护目镜",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fleece",
+      "translation": "加绒",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "buckle",
+      "translation": "带扣",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pants",
+      "translation": "裤子",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "👖"
+    },
+    {
+      "word": "bag",
+      "translation": "包",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 1,
+      "example": "",
+      "emoji": "👜"
+    },
+    {
+      "word": "hair bow",
+      "translation": "发蝴蝶结",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "jacket",
+      "translation": "夹克",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "🧥"
+    },
+    {
+      "word": "umbrella",
+      "translation": "雨伞",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": "☂️"
+    },
+    {
+      "word": "barrette",
+      "translation": "发夹",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "belt",
+      "translation": "皮带",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 1,
+      "example": "",
+      "emoji": "🔗"
+    },
+    {
+      "word": "dress",
+      "translation": "连衣裙",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": "👗"
+    },
+    {
+      "word": "swimsuit",
+      "translation": "泳衣",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dress-up clothes",
+      "translation": "装扮衣服",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bicycle helmet",
+      "translation": "自行车头盔",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "necklace",
+      "translation": "项链",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sandals",
+      "translation": "凉鞋",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "zipper",
+      "translation": "拉链",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "button",
+      "translation": "按钮",
+      "phonetic": "",
+      "category": "clothes",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tomato",
+      "translation": "番茄",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍅"
+    },
+    {
+      "word": "cucumber",
+      "translation": "黄瓜",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "celery",
+      "translation": "芹菜",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lettuce",
+      "translation": "生菜",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "olives",
+      "translation": "橄榄",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pastries",
+      "translation": "糕点",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cupcakes",
+      "translation": "纸杯蛋糕",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ice cream",
+      "translation": "冰淇淋",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🍦"
+    },
+    {
+      "word": "cookies",
+      "translation": "cookie",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🍪"
+    },
+    {
+      "word": "apple",
+      "translation": "苹果",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍎"
+    },
+    {
+      "word": "orange",
+      "translation": "橙色",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🟠"
+    },
+    {
+      "word": "watermelon",
+      "translation": "西瓜",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🍉"
+    },
+    {
+      "word": "banana",
+      "translation": "香蕉",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍌"
+    },
+    {
+      "word": "strawberries",
+      "translation": "草莓",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grapes",
+      "translation": "葡萄",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍇"
+    },
+    {
+      "word": "pineapple",
+      "translation": "菠萝",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🍍"
+    },
+    {
+      "word": "lemon",
+      "translation": "柠檬",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍋"
+    },
+    {
+      "word": "carrot",
+      "translation": "胡萝卜",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🥕"
+    },
+    {
+      "word": "potatoes",
+      "translation": "土豆",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "onions",
+      "translation": "洋葱",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "broccoli",
+      "translation": "西兰花",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "peas",
+      "translation": "豌豆",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cauliflower",
+      "translation": "花椰菜",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pumpkin",
+      "translation": "南瓜",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cabbage",
+      "translation": "卷心菜",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "red pepper",
+      "translation": "红辣椒",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "green beans",
+      "translation": "青豆",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pizza",
+      "translation": "披萨",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍕"
+    },
+    {
+      "word": "sandwich",
+      "translation": "三明治",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🥪"
+    },
+    {
+      "word": "hamburger",
+      "translation": "汉堡",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🍔"
+    },
+    {
+      "word": "omelet",
+      "translation": "煎蛋卷",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tea",
+      "translation": "茶",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": "🍵"
+    },
+    {
+      "word": "juice",
+      "translation": "果汁",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🧃"
+    },
+    {
+      "word": "coffee",
+      "translation": "咖啡",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "water",
+      "translation": "水",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "💧"
+    },
+    {
+      "word": "rice",
+      "translation": "大米",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": "🍚"
+    },
+    {
+      "word": "nuts",
+      "translation": "坚果",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bread",
+      "translation": "面包",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍞"
+    },
+    {
+      "word": "pasta",
+      "translation": "意大利面",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍝"
+    },
+    {
+      "word": "oil",
+      "translation": "油",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sugar",
+      "translation": "糖",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍬"
+    },
+    {
+      "word": "noodles",
+      "translation": "面条",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🍜"
+    },
+    {
+      "word": "honey",
+      "translation": "蜂蜜",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🍯"
+    },
+    {
+      "word": "spices",
+      "translation": "香料",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "flour",
+      "translation": "面粉",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "milk",
+      "translation": "牛奶",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": "🥛"
+    },
+    {
+      "word": "cheese",
+      "translation": "奶酪",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🧀"
+    },
+    {
+      "word": "eggs",
+      "translation": "鸡蛋",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": "🥚"
+    },
+    {
+      "word": "butter",
+      "translation": "黄油",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🧈"
+    },
+    {
+      "word": "yogurt",
+      "translation": "酸奶",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🥛"
+    },
+    {
+      "word": "fish",
+      "translation": "鱼",
+      "phonetic": "",
+      "category": "food",
+      "level": 1,
+      "example": "",
+      "emoji": "🐟"
+    },
+    {
+      "word": "chicken",
+      "translation": "鸡肉",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": "🐔"
+    },
+    {
+      "word": "sausages",
+      "translation": "香肠",
+      "phonetic": "",
+      "category": "food",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cereal",
+      "translation": "谷物",
+      "phonetic": "",
+      "category": "food",
+      "level": 2,
+      "example": "",
+      "emoji": "🥣"
+    },
+    {
+      "word": "curtain",
+      "translation": "窗帘",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lamp",
+      "translation": "灯",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": "💡"
+    },
+    {
+      "word": "alarm clock",
+      "translation": "闹钟",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bedside",
+      "translation": "床头",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "table",
+      "translation": "桌子",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🍽️"
+    },
+    {
+      "word": "window",
+      "translation": "窗口",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🪟"
+    },
+    {
+      "word": "beanbag",
+      "translation": "豆袋",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bed",
+      "translation": "床",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wardrobe",
+      "translation": "衣柜",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pillow",
+      "translation": "枕头",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "books",
+      "translation": "书籍",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "📚"
+    },
+    {
+      "word": "chair",
+      "translation": "椅子",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🪑"
+    },
+    {
+      "word": "clock",
+      "translation": "时钟",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🕰️"
+    },
+    {
+      "word": "fridge",
+      "translation": "冰箱",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🧊"
+    },
+    {
+      "word": "stove",
+      "translation": "炉灶",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🍲"
+    },
+    {
+      "word": "washing machine",
+      "translation": "洗衣机",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cabinets",
+      "translation": "橱柜",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "phone",
+      "translation": "手机",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "📱"
+    },
+    {
+      "word": "floor",
+      "translation": "地板",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🔲"
+    },
+    {
+      "word": "toys",
+      "translation": "玩具",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": "🧸"
+    },
+    {
+      "word": "mat",
+      "translation": "垫子",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "roof",
+      "translation": "屋顶",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "television",
+      "translation": "电视",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": "📺"
+    },
+    {
+      "word": "sofa",
+      "translation": "沙发",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cushion",
+      "translation": "垫子",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "potted",
+      "translation": "盆栽",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "plant",
+      "translation": "植物",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🪴"
+    },
+    {
+      "word": "picture",
+      "translation": "图片",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": "🖼️"
+    },
+    {
+      "word": "mirror",
+      "translation": "镜子",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🪞"
+    },
+    {
+      "word": "door",
+      "translation": "门",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": "🚪"
+    },
+    {
+      "word": "steps",
+      "translation": "步",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "doormat",
+      "translation": "门垫",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "faucet",
+      "translation": "水龙头",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "🚰"
+    },
+    {
+      "word": "towel",
+      "translation": "毛巾",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "shower",
+      "translation": "淋浴",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sink",
+      "translation": "水槽",
+      "phonetic": "",
+      "category": "house",
+      "level": 1,
+      "example": "",
+      "emoji": "🚰"
+    },
+    {
+      "word": "bathtub",
+      "translation": "浴缸",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toilet",
+      "translation": "马桶",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chimney",
+      "translation": "烟囱",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "paper",
+      "translation": "纸",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "📄"
+    },
+    {
+      "word": "side table",
+      "translation": "边桌",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "light",
+      "translation": "浅色",
+      "phonetic": "",
+      "category": "house",
+      "level": 2,
+      "example": "",
+      "emoji": "💡"
+    },
+    {
+      "word": "bookcase",
+      "translation": "书柜",
+      "phonetic": "",
+      "category": "house",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tepee",
+      "translation": "帐篷",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fire engine",
+      "translation": "消防车",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": "🚒"
+    },
+    {
+      "word": "princess",
+      "translation": "公主",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "costume",
+      "translation": "服装",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "firefighter",
+      "translation": "消防员",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": "🧑‍🚒"
+    },
+    {
+      "word": "dollhouse",
+      "translation": "玩偶屋",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "train track",
+      "translation": "火车轨道",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rocking horse",
+      "translation": "摇马",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "train set",
+      "translation": "火车套装",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "train",
+      "translation": "火车",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": "🚂"
+    },
+    {
+      "word": "balloons",
+      "translation": "气球",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tiara",
+      "translation": "头饰",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "doll",
+      "translation": "娃娃",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": "🪆"
+    },
+    {
+      "word": "toy box",
+      "translation": "玩具盒",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "marbles",
+      "translation": "弹珠",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kite",
+      "translation": "风筝",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": "🪁"
+    },
+    {
+      "word": "firefighter helmet",
+      "translation": "消防员头盔",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ball",
+      "translation": "球",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": "⚽"
+    },
+    {
+      "word": "tambourine",
+      "translation": "手鼓",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "draw",
+      "translation": "平局",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pictures",
+      "translation": "图片",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "read a book",
+      "translation": "读一本书",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "trumpet",
+      "translation": "喇叭",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": "🎺"
+    },
+    {
+      "word": "pencils",
+      "translation": "铅笔",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "xylophone",
+      "translation": "木琴",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": "🎵"
+    },
+    {
+      "word": "paper",
+      "translation": "纸",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": "📄"
+    },
+    {
+      "word": "paintbrushes",
+      "translation": "画笔",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rabbit",
+      "translation": "兔子",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": "🐰"
+    },
+    {
+      "word": "car",
+      "translation": "汽车",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": "🚗"
+    },
+    {
+      "word": "teddy bear",
+      "translation": "泰迪熊",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": "🧸"
+    },
+    {
+      "word": "robot",
+      "translation": "机器人",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": "🤖"
+    },
+    {
+      "word": "top",
+      "translation": "顶部",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "books",
+      "translation": "书籍",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": "📚"
+    },
+    {
+      "word": "rubber duck",
+      "translation": "橡皮鸭",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "drum",
+      "translation": "鼓",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": "🥁"
+    },
+    {
+      "word": "tea set",
+      "translation": "茶具",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "jigsaw puzzle",
+      "translation": "拼图",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "drumstick",
+      "translation": "鼓槌",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blocks",
+      "translation": "区块",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": "🧱"
+    },
+    {
+      "word": "modeling clay",
+      "translation": "造型粘土",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dinosaurs",
+      "translation": "恐龙",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "paints",
+      "translation": "油漆",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pens",
+      "translation": "钢笔",
+      "phonetic": "",
+      "category": "toys",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mallet",
+      "translation": "木槌",
+      "phonetic": "",
+      "category": "toys",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "play with a toy",
+      "translation": "玩玩具",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dress up",
+      "translation": "盛装打扮",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "play music",
+      "translation": "播放音乐",
+      "phonetic": "",
+      "category": "toys",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dish towel",
+      "translation": "洗碗巾",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sponges",
+      "translation": "海绵",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "scale",
+      "translation": "比例",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rolling pin",
+      "translation": "轧钉",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kettle",
+      "translation": "水壶",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "vegetable",
+      "translation": "蔬菜",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": "🥬"
+    },
+    {
+      "word": "peeler",
+      "translation": "削皮机",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "storage jars",
+      "translation": "储物罐",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chopsticks",
+      "translation": "筷子",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": "🥢"
+    },
+    {
+      "word": "faucet",
+      "translation": "水龙头",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": "🚰"
+    },
+    {
+      "word": "dishwashing liquid",
+      "translation": "洗碗液",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "knife",
+      "translation": "刀",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": "🔪"
+    },
+    {
+      "word": "colander",
+      "translation": "滤器",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sieve",
+      "translation": "筛",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cake pan",
+      "translation": "蛋糕锅",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fork",
+      "translation": "叉子",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 1,
+      "example": "",
+      "emoji": "🍴"
+    },
+    {
+      "word": "plate",
+      "translation": "板",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": "🍽️"
+    },
+    {
+      "word": "dustpan and brush",
+      "translation": "簸箕和刷子",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bucket",
+      "translation": "水桶",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": "🪣"
+    },
+    {
+      "word": "mop",
+      "translation": "拖把",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sink",
+      "translation": "水槽",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 1,
+      "example": "",
+      "emoji": "🚰"
+    },
+    {
+      "word": "spoon",
+      "translation": "勺子",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": "🥄"
+    },
+    {
+      "word": "cereal bowl",
+      "translation": "麦片碗",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "frying pan",
+      "translation": "煎锅",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": "🍳"
+    },
+    {
+      "word": "mug",
+      "translation": "马克杯",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 1,
+      "example": "",
+      "emoji": "☕"
+    },
+    {
+      "word": "grater",
+      "translation": "磨碎机",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pot",
+      "translation": "锅",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 1,
+      "example": "",
+      "emoji": "🍲"
+    },
+    {
+      "word": "toaster",
+      "translation": "烤面包机",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sharp knife",
+      "translation": "锋利的刀",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "glass",
+      "translation": "玻璃",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": "🥃"
+    },
+    {
+      "word": "jug",
+      "translation": "水壶",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cup and saucer",
+      "translation": "杯碟",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mixing bowl",
+      "translation": "搅拌碗",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chopping board",
+      "translation": "砧板",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "herbs",
+      "translation": "香草",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cookie cutters",
+      "translation": "饼干切割机",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "whisk",
+      "translation": "搅打",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wooden",
+      "translation": "木制",
+      "phonetic": "",
+      "category": "kitchen",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cat",
+      "translation": "猫",
+      "phonetic": "",
+      "category": "pets",
+      "level": 1,
+      "example": "",
+      "emoji": "🐱"
+    },
+    {
+      "word": "dog",
+      "translation": "狗",
+      "phonetic": "",
+      "category": "pets",
+      "level": 1,
+      "example": "",
+      "emoji": "🐶"
+    },
+    {
+      "word": "hamster cage",
+      "translation": "仓鼠笼",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "parakeet",
+      "translation": "鹦鹉",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": "🦜"
+    },
+    {
+      "word": "fish tank",
+      "translation": "鱼缸",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toy",
+      "translation": "玩具",
+      "phonetic": "",
+      "category": "pets",
+      "level": 1,
+      "example": "",
+      "emoji": "🧸"
+    },
+    {
+      "word": "bone",
+      "translation": "骨骼",
+      "phonetic": "",
+      "category": "pets",
+      "level": 1,
+      "example": "",
+      "emoji": "🦴"
+    },
+    {
+      "word": "dog bowl",
+      "translation": "狗碗",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cat bowl",
+      "translation": "猫碗",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toy mouse",
+      "translation": "玩具鼠标",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kitten",
+      "translation": "小猫",
+      "phonetic": "",
+      "category": "pets",
+      "level": 2,
+      "example": "",
+      "emoji": "🐈"
+    },
+    {
+      "word": "pet carrier",
+      "translation": "宠物背带",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hutch",
+      "translation": "笼舍",
+      "phonetic": "",
+      "category": "pets",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "guinea pig",
+      "translation": "豚鼠",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": "🐹"
+    },
+    {
+      "word": "rabbit",
+      "translation": "兔子",
+      "phonetic": "",
+      "category": "pets",
+      "level": 2,
+      "example": "",
+      "emoji": "🐰"
+    },
+    {
+      "word": "goldfish",
+      "translation": "金鱼",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": "🐠"
+    },
+    {
+      "word": "lead",
+      "translation": "铅",
+      "phonetic": "",
+      "category": "pets",
+      "level": 1,
+      "example": "",
+      "emoji": "🦮"
+    },
+    {
+      "word": "hamster wheel",
+      "translation": "仓鼠轮",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hamster",
+      "translation": "仓鼠",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": "🐹"
+    },
+    {
+      "word": "spinach leaves",
+      "translation": "菠菜叶",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "birdcage",
+      "translation": "鸟笼",
+      "phonetic": "",
+      "category": "pets",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "puppy",
+      "translation": "小狗",
+      "phonetic": "",
+      "category": "pets",
+      "level": 2,
+      "example": "",
+      "emoji": "🐕"
+    },
+    {
+      "word": "collar",
+      "translation": "衣领",
+      "phonetic": "",
+      "category": "pets",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dog bed",
+      "translation": "狗床",
+      "phonetic": "",
+      "category": "pets",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hay",
+      "translation": "干草",
+      "phonetic": "",
+      "category": "pets",
+      "level": 1,
+      "example": "",
+      "emoji": "🌾"
+    },
+    {
+      "word": "shed",
+      "translation": "棚",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🏚️"
+    },
+    {
+      "word": "birdhouse",
+      "translation": "鸟舍",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": "🐦"
+    },
+    {
+      "word": "bulbs",
+      "translation": "灯泡",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🧅"
+    },
+    {
+      "word": "spider",
+      "translation": "蜘蛛",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🕷️"
+    },
+    {
+      "word": "fence",
+      "translation": "栅栏",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🚧"
+    },
+    {
+      "word": "ladybug",
+      "translation": "瓢虫",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": "🐞"
+    },
+    {
+      "word": "fly",
+      "translation": "苍蝇",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🪰"
+    },
+    {
+      "word": "leaf",
+      "translation": "叶",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🍃"
+    },
+    {
+      "word": "roses",
+      "translation": "玫瑰",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🌹"
+    },
+    {
+      "word": "tree trunk",
+      "translation": "树干",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bush",
+      "translation": "灌木丛",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🌲"
+    },
+    {
+      "word": "petal",
+      "translation": "花瓣",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "branch",
+      "translation": "分支",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🌿"
+    },
+    {
+      "word": "rosebud",
+      "translation": "玫瑰花蕾",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "web",
+      "translation": "蜘蛛网",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🕸️"
+    },
+    {
+      "word": "bird",
+      "translation": "鸟",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🐦"
+    },
+    {
+      "word": "snail",
+      "translation": "蜗牛",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🐌"
+    },
+    {
+      "word": "trowel",
+      "translation": "抹刀",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🪏"
+    },
+    {
+      "word": "lawn",
+      "translation": "草坪",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🌱"
+    },
+    {
+      "word": "wheelbarrow",
+      "translation": "手推车",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": "🛒"
+    },
+    {
+      "word": "hose",
+      "translation": "软管",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lawn mower",
+      "translation": "割草机",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "watering can",
+      "translation": "浇水罐",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": "🚿"
+    },
+    {
+      "word": "broom",
+      "translation": "扫帚",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gardening",
+      "translation": "园艺",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gloves",
+      "translation": "手套",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🧤"
+    },
+    {
+      "word": "bee",
+      "translation": "蜜蜂",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🐝"
+    },
+    {
+      "word": "worm",
+      "translation": "蠕虫",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🪱"
+    },
+    {
+      "word": "daffodils",
+      "translation": "水仙花",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "shovel",
+      "translation": "铲子",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🪏"
+    },
+    {
+      "word": "roots",
+      "translation": "根",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "canes",
+      "translation": "手杖",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "string",
+      "translation": "绳子",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "soil",
+      "translation": "土壤",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🟤"
+    },
+    {
+      "word": "plant pot",
+      "translation": "植物盆栽",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fern",
+      "translation": "蕨类植物",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "garden",
+      "translation": "花园",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🌷"
+    },
+    {
+      "word": "fork",
+      "translation": "叉子",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🍴"
+    },
+    {
+      "word": "slug",
+      "translation": "鼻涕虫",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ants",
+      "translation": "蚂蚁",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "stem",
+      "translation": "茎",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "flower",
+      "translation": "花",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🌼"
+    },
+    {
+      "word": "woodlouse",
+      "translation": "鼠妇",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sunflower",
+      "translation": "向日葵",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "seeds",
+      "translation": "种子",
+      "phonetic": "",
+      "category": "yard",
+      "level": 2,
+      "example": "",
+      "emoji": "🌱"
+    },
+    {
+      "word": "blossom",
+      "translation": "开花",
+      "phonetic": "",
+      "category": "yard",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tree",
+      "translation": "树",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": "🌳"
+    },
+    {
+      "word": "bark",
+      "translation": "树皮",
+      "phonetic": "",
+      "category": "yard",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blond",
+      "translation": "金发",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gray",
+      "translation": "灰色",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "⬜"
+    },
+    {
+      "word": "baby",
+      "translation": "婴儿",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "👶"
+    },
+    {
+      "word": "boy",
+      "translation": "男孩",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "👦"
+    },
+    {
+      "word": "girl",
+      "translation": "女孩",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "👧"
+    },
+    {
+      "word": "teenager",
+      "translation": "青少年",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "man",
+      "translation": "男性",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "👨"
+    },
+    {
+      "word": "woman",
+      "translation": "女性",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "👩"
+    },
+    {
+      "word": "child",
+      "translation": "儿童",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "🧒"
+    },
+    {
+      "word": "adolescent",
+      "translation": "青少年",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "adult",
+      "translation": "成人",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toddler",
+      "translation": "幼儿",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kid",
+      "translation": "小孩",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "old person",
+      "translation": "老人",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fair",
+      "translation": "公平",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "curly",
+      "translation": "卷曲",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "red",
+      "translation": "红色",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "🔴"
+    },
+    {
+      "word": "dark",
+      "translation": "深色",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "brown",
+      "translation": "棕色",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "🟫"
+    },
+    {
+      "word": "short",
+      "translation": "短",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "📏"
+    },
+    {
+      "word": "gone",
+      "translation": "再见",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "long",
+      "translation": "长的",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bald",
+      "translation": "秃顶",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "straight",
+      "translation": "直",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "spiky",
+      "translation": "尖刺",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "light",
+      "translation": "浅色",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "💡"
+    },
+    {
+      "word": "wavy",
+      "translation": "波浪状",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "auburn",
+      "translation": "奥本",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "graceful",
+      "translation": "优雅",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "naughty",
+      "translation": "淘气",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "clumsy",
+      "translation": "笨拙",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grumpy",
+      "translation": "脾气暴躁",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "smart",
+      "translation": "智能",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "happy",
+      "translation": "开心",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "😀"
+    },
+    {
+      "word": "surprised",
+      "translation": "惊讶",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": "😮"
+    },
+    {
+      "word": "kind",
+      "translation": "友善的",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "😇"
+    },
+    {
+      "word": "greedy",
+      "translation": "贪婪",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "asleep",
+      "translation": "睡着了",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "confused",
+      "translation": "困惑",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "quiet",
+      "translation": "安静",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "scared",
+      "translation": "害怕",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "😱"
+    },
+    {
+      "word": "sad",
+      "translation": "伤心的",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": "😢"
+    },
+    {
+      "word": "noisy",
+      "translation": "嘈杂",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lazy",
+      "translation": "懒惰",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "awake",
+      "translation": "唤醒",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "polite",
+      "translation": "礼貌",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "helpful",
+      "translation": "有帮助",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "confident",
+      "translation": "信心十足",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "worried",
+      "translation": "担心",
+      "phonetic": "",
+      "category": "people",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hungry",
+      "translation": "饿了",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "calm",
+      "translation": "平静",
+      "phonetic": "",
+      "category": "people",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "strong",
+      "translation": "强",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": "💪"
+    },
+    {
+      "word": "funny",
+      "translation": "滑稽",
+      "phonetic": "",
+      "category": "people",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "birds",
+      "translation": "鸟",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dragonfly",
+      "translation": "蜻蜓",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kayak",
+      "translation": "皮划艇",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tent",
+      "translation": "帐篷",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wild mushroom",
+      "translation": "野生蘑菇",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "eggs",
+      "translation": "鸡蛋",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "🥚"
+    },
+    {
+      "word": "tadpole",
+      "translation": "蝌蚪",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sticks",
+      "translation": "棍子",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mountain bikers",
+      "translation": "山地自行车骑行者",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fox",
+      "translation": "狐狸",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "🦊"
+    },
+    {
+      "word": "burrow",
+      "translation": "洞穴",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gate",
+      "translation": "门",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "camper",
+      "translation": "露营车",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hedge",
+      "translation": "对冲",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hikers",
+      "translation": "徒步旅行者",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "trail",
+      "translation": "步道",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "horse chestnuts",
+      "translation": "马栗",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pine cone",
+      "translation": "松果",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Campsite",
+      "translation": "露营地",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "flowers",
+      "translation": "花卉",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": "🌷"
+    },
+    {
+      "word": "bee",
+      "translation": "蜜蜂",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "🐝"
+    },
+    {
+      "word": "bud",
+      "translation": "芽",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mountain",
+      "translation": "山",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": "⛰️"
+    },
+    {
+      "word": "bird of prey",
+      "translation": "猛禽",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "squirrel",
+      "translation": "松鼠",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": "🐿️"
+    },
+    {
+      "word": "river",
+      "translation": "河流",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": "🏞️"
+    },
+    {
+      "word": "stream",
+      "translation": "流",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hare",
+      "translation": "野兔",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wasp",
+      "translation": "黄蜂",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "caterpillar",
+      "translation": "毛毛虫",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chrysalis",
+      "translation": "蛹",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "butterfly",
+      "translation": "蝴蝶",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": "🦋"
+    },
+    {
+      "word": "grass",
+      "translation": "草",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": "🌱"
+    },
+    {
+      "word": "froglet",
+      "translation": "青蛙",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "frog",
+      "translation": "青蛙",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "🐸"
+    },
+    {
+      "word": "hill",
+      "translation": "山丘",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "⛰️"
+    },
+    {
+      "word": "climber",
+      "translation": "登山者",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "waterfall",
+      "translation": "瀑布",
+      "phonetic": "",
+      "category": "country",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bridge",
+      "translation": "桥梁",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": "🌉"
+    },
+    {
+      "word": "trees",
+      "translation": "树木",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sky",
+      "translation": "天空",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "🌅"
+    },
+    {
+      "word": "sun",
+      "translation": "太阳",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "☀️"
+    },
+    {
+      "word": "cloud",
+      "translation": "云",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": "☁️"
+    },
+    {
+      "word": "soil",
+      "translation": "土壤",
+      "phonetic": "",
+      "category": "country",
+      "level": 1,
+      "example": "",
+      "emoji": "🟤"
+    },
+    {
+      "word": "acorn",
+      "translation": "橡子",
+      "phonetic": "",
+      "category": "country",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "construction",
+      "translation": "施工",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "site",
+      "translation": "地点",
+      "phonetic": "",
+      "category": "city",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "market",
+      "translation": "市场",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🏪"
+    },
+    {
+      "word": "mall",
+      "translation": "商场",
+      "phonetic": "",
+      "category": "city",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "museum",
+      "translation": "博物馆",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🏛️"
+    },
+    {
+      "word": "theater",
+      "translation": "剧院",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bank",
+      "translation": "银行",
+      "phonetic": "",
+      "category": "city",
+      "level": 1,
+      "example": "",
+      "emoji": "🏦"
+    },
+    {
+      "word": "police station",
+      "translation": "派出所",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "movie",
+      "translation": "电影",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dentist",
+      "translation": "牙医",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "🦷"
+    },
+    {
+      "word": "butcher",
+      "translation": "屠夫",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grocery store",
+      "translation": "生鲜杂货店",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "restaurant",
+      "translation": "餐厅",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "🍽️"
+    },
+    {
+      "word": "hospital",
+      "translation": "医院",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "🏥"
+    },
+    {
+      "word": "synagogue",
+      "translation": "犹太教堂",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bakery",
+      "translation": "面包店",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🥐"
+    },
+    {
+      "word": "bench",
+      "translation": "长凳",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🪑"
+    },
+    {
+      "word": "taxi",
+      "translation": "出租车",
+      "phonetic": "",
+      "category": "city",
+      "level": 1,
+      "example": "",
+      "emoji": "🚕"
+    },
+    {
+      "word": "beach",
+      "translation": "海滩",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🏖️"
+    },
+    {
+      "word": "shoppers",
+      "translation": "购物者",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "takeout",
+      "translation": "外卖",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "road",
+      "translation": "道路",
+      "phonetic": "",
+      "category": "city",
+      "level": 1,
+      "example": "",
+      "emoji": "🛣️"
+    },
+    {
+      "word": "fountain",
+      "translation": "喷泉",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "⛲"
+    },
+    {
+      "word": "swing",
+      "translation": "秋千",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "park",
+      "translation": "公园",
+      "phonetic": "",
+      "category": "city",
+      "level": 1,
+      "example": "",
+      "emoji": "🏞️"
+    },
+    {
+      "word": "bouncy castle",
+      "translation": "弹力城堡",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "temple",
+      "translation": "寺庙",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "parking lot",
+      "translation": "停车场",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "🅿️"
+    },
+    {
+      "word": "airport",
+      "translation": "机场",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "🛫"
+    },
+    {
+      "word": "apartments",
+      "translation": "公寓",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "houses",
+      "translation": "房屋",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sidewalk",
+      "translation": "人行道",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "🚶"
+    },
+    {
+      "word": "school",
+      "translation": "学校",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🏫"
+    },
+    {
+      "word": "skyscraper",
+      "translation": "摩天大楼",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "church",
+      "translation": "教堂",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "⛪"
+    },
+    {
+      "word": "statue",
+      "translation": "雕像",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🗿"
+    },
+    {
+      "word": "town hall",
+      "translation": "市政厅",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "train station",
+      "translation": "火车站",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "optician",
+      "translation": "验光师",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "candy store",
+      "translation": "糖果店",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mosque",
+      "translation": "清真寺",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bridge",
+      "translation": "桥梁",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": "🌉"
+    },
+    {
+      "word": "bus stop",
+      "translation": "公交车站",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "slide",
+      "translation": "幻灯片",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "runway",
+      "translation": "跑道",
+      "phonetic": "",
+      "category": "city",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toy store",
+      "translation": "玩具店",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "library",
+      "translation": "图书馆",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": "📚"
+    },
+    {
+      "word": "supermarket",
+      "translation": "超市",
+      "phonetic": "",
+      "category": "city",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sheep",
+      "translation": "绵羊",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🐑"
+    },
+    {
+      "word": "lambs",
+      "translation": "羊羔",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hay",
+      "translation": "干草",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": "🌾"
+    },
+    {
+      "word": "hen",
+      "translation": "母鸡",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": "🐔"
+    },
+    {
+      "word": "chicks",
+      "translation": "小鸡",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rooster",
+      "translation": "公鸡",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": "🐓"
+    },
+    {
+      "word": "eggs",
+      "translation": "鸡蛋",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": "🥚"
+    },
+    {
+      "word": "chicken",
+      "translation": "鸡肉",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": "🐔"
+    },
+    {
+      "word": "coop",
+      "translation": "鸡舍",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "barn",
+      "translation": "谷仓",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": "🏚️"
+    },
+    {
+      "word": "horse",
+      "translation": "马",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🐴"
+    },
+    {
+      "word": "foal",
+      "translation": "小马驹",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "stable",
+      "translation": "马厩",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "donkey",
+      "translation": "驴",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🫏"
+    },
+    {
+      "word": "barn owl",
+      "translation": "谷仓猫头鹰",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "owlet",
+      "translation": "小猫头鹰",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "crow",
+      "translation": "乌鸦",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wild rabbits",
+      "translation": "野兔",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "farmer",
+      "translation": "农民",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🧑‍🌾"
+    },
+    {
+      "word": "tractor",
+      "translation": "拖拉机",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": "🚜"
+    },
+    {
+      "word": "tractor with plow",
+      "translation": "带犁的拖拉机",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "soil",
+      "translation": "土壤",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": "🟤"
+    },
+    {
+      "word": "sheepdog",
+      "translation": "牧羊犬",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fields",
+      "translation": "字段",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fence",
+      "translation": "栅栏",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🚧"
+    },
+    {
+      "word": "peacock",
+      "translation": "孔雀",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "turkey",
+      "translation": "土耳其",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🦃"
+    },
+    {
+      "word": "turkey chick",
+      "translation": "火鸡小妞",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cows",
+      "translation": "奶牛",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "calves",
+      "translation": "小腿",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pigs",
+      "translation": "猪",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pigsty",
+      "translation": "猪圈",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "goats",
+      "translation": "山羊",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kids",
+      "translation": "儿童",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ducks",
+      "translation": "鸭子",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "goose",
+      "translation": "鹅",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🪿"
+    },
+    {
+      "word": "beehive",
+      "translation": "蜂巢",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bees",
+      "translation": "蜜蜂",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blackbird",
+      "translation": "黑鸟",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hay bales",
+      "translation": "干草捆",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "combine harvester",
+      "translation": "联合收割机",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "corn",
+      "translation": "玉米",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": "🌽"
+    },
+    {
+      "word": "apples",
+      "translation": "苹果",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "coffee beans",
+      "translation": "咖啡豆",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rice plants",
+      "translation": "水稻植物",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pineapples",
+      "translation": "菠萝",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wheat",
+      "translation": "小麦",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": "🌾"
+    },
+    {
+      "word": "olives",
+      "translation": "橄榄",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pears",
+      "translation": "梨",
+      "phonetic": "",
+      "category": "farm",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tea plants",
+      "translation": "茶树",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bananas",
+      "translation": "香蕉",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mud",
+      "translation": "泥",
+      "phonetic": "",
+      "category": "farm",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ducklings",
+      "translation": "小鸭子",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gosling",
+      "translation": "高斯林",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "piglets",
+      "translation": "仔猪",
+      "phonetic": "",
+      "category": "farm",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rhinoceros",
+      "translation": "犀牛",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chimpanzee",
+      "translation": "黑猩猩",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "jaguar",
+      "translation": "美洲虎",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "elephant calf",
+      "translation": "大象小牛",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "elephant",
+      "translation": "大象",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐘"
+    },
+    {
+      "word": "deer",
+      "translation": "鹿",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🦌"
+    },
+    {
+      "word": "lion",
+      "translation": "狮子",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🦁"
+    },
+    {
+      "word": "seagull",
+      "translation": "海鸥",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kiwi",
+      "translation": "猕猴桃",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "giraffe",
+      "translation": "长颈鹿",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🦒"
+    },
+    {
+      "word": "camel",
+      "translation": "骆驼",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🐫"
+    },
+    {
+      "word": "panda",
+      "translation": "熊猫",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🐼"
+    },
+    {
+      "word": "cub",
+      "translation": "幼崽",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lion cubs",
+      "translation": "狮子幼崽",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "zebra",
+      "translation": "斑马",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🦓"
+    },
+    {
+      "word": "zebra foal",
+      "translation": "斑马驹",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tortoise",
+      "translation": "乌龟",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐢"
+    },
+    {
+      "word": "parrot",
+      "translation": "鹦鹉",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🦜"
+    },
+    {
+      "word": "mouse",
+      "translation": "鼠标",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🐭"
+    },
+    {
+      "word": "hippopotamus",
+      "translation": "河马",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🦛"
+    },
+    {
+      "word": "leopard",
+      "translation": "豹子",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐆"
+    },
+    {
+      "word": "cricket",
+      "translation": "板球",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "spider",
+      "translation": "蜘蛛",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🕷️"
+    },
+    {
+      "word": "cheetah",
+      "translation": "猎豹",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐆"
+    },
+    {
+      "word": "gorilla",
+      "translation": "大猩猩",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🦍"
+    },
+    {
+      "word": "eagle",
+      "translation": "鹰",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "beetle",
+      "translation": "甲虫",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "flamingo",
+      "translation": "火烈鸟",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "moth",
+      "translation": "飞蛾",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bat",
+      "translation": "蝙蝠",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lizard",
+      "translation": "蜥蜴",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🦎"
+    },
+    {
+      "word": "koala",
+      "translation": "考拉",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "snake",
+      "translation": "蛇",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🐍"
+    },
+    {
+      "word": "monkey",
+      "translation": "猴子",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🐒"
+    },
+    {
+      "word": "kangaroo",
+      "translation": "袋鼠",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🦘"
+    },
+    {
+      "word": "tiger",
+      "translation": "老虎",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🐯"
+    },
+    {
+      "word": "tiger cub",
+      "translation": "老虎幼崽",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wolf",
+      "translation": "狼",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🐺"
+    },
+    {
+      "word": "frog",
+      "translation": "青蛙",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🐸"
+    },
+    {
+      "word": "joey",
+      "translation": "幼兽",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bear cub",
+      "translation": "小熊",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ostrich",
+      "translation": "鸵鸟",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bear",
+      "translation": "熊",
+      "phonetic": "",
+      "category": "wild-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🐻"
+    },
+    {
+      "word": "tropical fish",
+      "translation": "热带鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lobster",
+      "translation": "龙虾",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🦞"
+    },
+    {
+      "word": "octopus",
+      "translation": "章鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐙"
+    },
+    {
+      "word": "box jellyfish",
+      "translation": "盒装水母",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sea snail",
+      "translation": "海螺",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sea turtle",
+      "translation": "海龟",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "shark",
+      "translation": "鲨鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🦈"
+    },
+    {
+      "word": "cod",
+      "translation": "鳕鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mackerel",
+      "translation": "鲭鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "starfish",
+      "translation": "海星",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "⭐"
+    },
+    {
+      "word": "sunstar",
+      "translation": "sunstar",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sea snake",
+      "translation": "海蛇",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "stingray",
+      "translation": "黄貂鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "swans and cygnets",
+      "translation": "天鹅和天鹅",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "beaver",
+      "translation": "海狸",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "otter",
+      "translation": "水獭",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🦦"
+    },
+    {
+      "word": "water vole",
+      "translation": "水鼠",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "seahorse",
+      "translation": "海马",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐘"
+    },
+    {
+      "word": "mallard ducks",
+      "translation": "野鸭",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pond snail",
+      "translation": "池塘蜗牛",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "frog",
+      "translation": "青蛙",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🐸"
+    },
+    {
+      "word": "saltwater crab",
+      "translation": "咸水蟹",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "shrimp",
+      "translation": "虾",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 2,
+      "example": "",
+      "emoji": "🦐"
+    },
+    {
+      "word": "orca",
+      "translation": "虎鲸",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "clam",
+      "translation": "蛤蜊",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "razor clams",
+      "translation": "剃须刀蛤蜊",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dolphin",
+      "translation": "海豚",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐬"
+    },
+    {
+      "word": "beluga whale",
+      "translation": "白鲸",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blue whale",
+      "translation": "蓝鲸",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "seal",
+      "translation": "印章",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🦭"
+    },
+    {
+      "word": "penguin",
+      "translation": "企鹅",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐧"
+    },
+    {
+      "word": "sea lion",
+      "translation": "海狮",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "crocodile",
+      "translation": "鳄鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐊"
+    },
+    {
+      "word": "alligator",
+      "translation": "短吻鳄",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": "🐊"
+    },
+    {
+      "word": "crayfish",
+      "translation": "小龙虾",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "freshwater crab",
+      "translation": "淡水蟹",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "newt",
+      "translation": "蝾螈",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fry",
+      "translation": "油炸",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "adult trout",
+      "translation": "鳟鱼成鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "eggs",
+      "translation": "鸡蛋",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": "🥚"
+    },
+    {
+      "word": "carp",
+      "translation": "鲤鱼",
+      "phonetic": "",
+      "category": "sea-animals",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fire engine",
+      "translation": "消防车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": "🚒"
+    },
+    {
+      "word": "rowboat",
+      "translation": "划艇",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "speedboat",
+      "translation": "快艇",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "kayak",
+      "translation": "皮划艇",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ambulance",
+      "translation": "救护车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": "🚑"
+    },
+    {
+      "word": "dump truck",
+      "translation": "自卸车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "police car",
+      "translation": "警车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": "🚓"
+    },
+    {
+      "word": "camper van",
+      "translation": "露营车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bike",
+      "translation": "自行车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 1,
+      "example": "",
+      "emoji": "🚲"
+    },
+    {
+      "word": "ice cream truck",
+      "translation": "冰淇淋车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sport-utility vehicle",
+      "translation": "运动型多功能车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "car",
+      "translation": "汽车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 1,
+      "example": "",
+      "emoji": "🚗"
+    },
+    {
+      "word": "hot-air",
+      "translation": "热空气",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "balloon",
+      "translation": "气球",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": "🎈"
+    },
+    {
+      "word": "plane",
+      "translation": "飞机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": "✈️"
+    },
+    {
+      "word": "fishing boat",
+      "translation": "渔船",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "seaplane",
+      "translation": "水上飞机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "horse and rider",
+      "translation": "马和骑手",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "van",
+      "translation": "面包车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 1,
+      "example": "",
+      "emoji": "🚐"
+    },
+    {
+      "word": "skateboarder",
+      "translation": "滑板运动员",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "truck",
+      "translation": "卡车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": "🚚"
+    },
+    {
+      "word": "tractor",
+      "translation": "拖拉机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": "🚜"
+    },
+    {
+      "word": "cement mixer",
+      "translation": "水泥搅拌机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "digger",
+      "translation": "挖掘机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "motorcycle",
+      "translation": "摩托车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": "🏍️"
+    },
+    {
+      "word": "garbage truck",
+      "translation": "垃圾车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "race car",
+      "translation": "赛车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "biplane",
+      "translation": "双翼飞机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "glider",
+      "translation": "滑翔机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rescue helicopter",
+      "translation": "救援直升机",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bus",
+      "translation": "巴士",
+      "phonetic": "",
+      "category": "transport",
+      "level": 1,
+      "example": "",
+      "emoji": "🚌"
+    },
+    {
+      "word": "motor scooter",
+      "translation": "电动滑板车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sailboat",
+      "translation": "帆船",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rescue boat",
+      "translation": "救生艇",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ferry",
+      "translation": "渡轮",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "runner",
+      "translation": "跑步者",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "train",
+      "translation": "火车",
+      "phonetic": "",
+      "category": "transport",
+      "level": 2,
+      "example": "",
+      "emoji": "🚂"
+    },
+    {
+      "word": "scooter rider",
+      "translation": "滑板车乘客",
+      "phonetic": "",
+      "category": "transport",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cluck! cluck",
+      "translation": "咯咯！咯咯",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "woooh",
+      "translation": "woooh",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ooh",
+      "translation": "哦",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bleep",
+      "translation": "bleep",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ping",
+      "translation": "偵測",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hoot",
+      "translation": "hoot",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "woof",
+      "translation": "汪",
+      "phonetic": "",
+      "category": "noisy-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nurse",
+      "translation": "护士",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": "👩‍⚕️"
+    },
+    {
+      "word": "fashion designer",
+      "translation": "时装设计师",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "singer",
+      "translation": "歌手",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "scientist",
+      "translation": "科学家",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "🧑‍🔬"
+    },
+    {
+      "word": "musician",
+      "translation": "音乐家",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "👨‍🎤"
+    },
+    {
+      "word": "dentist",
+      "translation": "牙医",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "🦷"
+    },
+    {
+      "word": "artist",
+      "translation": "艺术家",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": "👨‍🎨"
+    },
+    {
+      "word": "hairdresser",
+      "translation": "美发师",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "actor",
+      "translation": "演员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "astronaut",
+      "translation": "宇航员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "builder",
+      "translation": "构建器",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "👷"
+    },
+    {
+      "word": "teacher",
+      "translation": "教师",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "👩‍🏫"
+    },
+    {
+      "word": "librarian",
+      "translation": "图书管理员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "doctor",
+      "translation": "医生",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": "👩‍⚕️"
+    },
+    {
+      "word": "firefighter",
+      "translation": "消防员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "🧑‍🚒"
+    },
+    {
+      "word": "music",
+      "translation": "音乐",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": "🎵"
+    },
+    {
+      "word": "martial arts",
+      "translation": "武术",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dancing",
+      "translation": "跳舞",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "gymnastics",
+      "translation": "体操",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "swimming",
+      "translation": "游泳",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "vet",
+      "translation": "兽医",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 1,
+      "example": "",
+      "emoji": "🩺"
+    },
+    {
+      "word": "film director",
+      "translation": "电影导演",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "soccer player",
+      "translation": "足球运动员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "chef",
+      "translation": "厨师",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 1,
+      "example": "",
+      "emoji": "👨‍🍳"
+    },
+    {
+      "word": "pilot",
+      "translation": "飞行员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": "👨‍✈️"
+    },
+    {
+      "word": "lawyer",
+      "translation": "律师",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "athlete",
+      "translation": "运动员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dancer",
+      "translation": "舞者",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "police officer",
+      "translation": "警察",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": "👮"
+    },
+    {
+      "word": "tennis player",
+      "translation": "网球运动员",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "engineer",
+      "translation": "工程师",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "president",
+      "translation": "会长",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "writer",
+      "translation": "作家",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "babysitter",
+      "translation": "保姆",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "soldier",
+      "translation": "士兵",
+      "phonetic": "",
+      "category": "jobs",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "moon",
+      "translation": "月亮",
+      "phonetic": "",
+      "category": "places",
+      "level": 1,
+      "example": "",
+      "emoji": "🌙"
+    },
+    {
+      "word": "comet",
+      "translation": "彗星",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "igloo",
+      "translation": "冰屋",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "polar bear",
+      "translation": "北极熊",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ice fishing",
+      "translation": "冰上钓鱼",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grasses",
+      "translation": "草",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lions",
+      "translation": "狮子",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "antelope",
+      "translation": "羚羊",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "diver",
+      "translation": "潜水员",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "coral",
+      "translation": "珊瑚",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🪸"
+    },
+    {
+      "word": "shark",
+      "translation": "鲨鱼",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🦈"
+    },
+    {
+      "word": "shipwreck",
+      "translation": "沉船",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fish",
+      "translation": "鱼",
+      "phonetic": "",
+      "category": "places",
+      "level": 1,
+      "example": "",
+      "emoji": "🐟"
+    },
+    {
+      "word": "seabed",
+      "translation": "海床",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "island",
+      "translation": "岛屿",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🏝️"
+    },
+    {
+      "word": "space shuttle",
+      "translation": "航天飞机",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rocket",
+      "translation": "火箭",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🚀"
+    },
+    {
+      "word": "stars",
+      "translation": "星",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "✨"
+    },
+    {
+      "word": "cactus",
+      "translation": "仙人掌",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "scorpion",
+      "translation": "蝎子",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "camel",
+      "translation": "骆驼",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🐫"
+    },
+    {
+      "word": "Earth",
+      "translation": "地球",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "valley",
+      "translation": "山谷",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mountains",
+      "translation": "山脉",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": "🏔️"
+    },
+    {
+      "word": "cliff",
+      "translation": "悬崖",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lake",
+      "translation": "湖泊",
+      "phonetic": "",
+      "category": "places",
+      "level": 1,
+      "example": "",
+      "emoji": "🏞️"
+    },
+    {
+      "word": "beach",
+      "translation": "海滩",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🏖️"
+    },
+    {
+      "word": "volcano",
+      "translation": "火山",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tarantula",
+      "translation": "狼蛛",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tree",
+      "translation": "树",
+      "phonetic": "",
+      "category": "places",
+      "level": 1,
+      "example": "",
+      "emoji": "🌳"
+    },
+    {
+      "word": "parrot",
+      "translation": "鹦鹉",
+      "phonetic": "",
+      "category": "places",
+      "level": 2,
+      "example": "",
+      "emoji": "🦜"
+    },
+    {
+      "word": "web",
+      "translation": "蜘蛛网",
+      "phonetic": "",
+      "category": "places",
+      "level": 1,
+      "example": "",
+      "emoji": "🕸️"
+    },
+    {
+      "word": "estuary",
+      "translation": "河口",
+      "phonetic": "",
+      "category": "places",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sun",
+      "translation": "太阳",
+      "phonetic": "",
+      "category": "places",
+      "level": 1,
+      "example": "",
+      "emoji": "☀️"
+    },
+    {
+      "word": "red",
+      "translation": "红色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "🔴"
+    },
+    {
+      "word": "circle",
+      "translation": "圆",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "⭕"
+    },
+    {
+      "word": "brown",
+      "translation": "棕色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "🟫"
+    },
+    {
+      "word": "diamond",
+      "translation": "钻石",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": "💎"
+    },
+    {
+      "word": "yellow",
+      "translation": "黄色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "💛"
+    },
+    {
+      "word": "triangle",
+      "translation": "三角形",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": "🔺"
+    },
+    {
+      "word": "white",
+      "translation": "白色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "⚪"
+    },
+    {
+      "word": "oval",
+      "translation": "椭圆形",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "🥚"
+    },
+    {
+      "word": "orange",
+      "translation": "橙色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "🟠"
+    },
+    {
+      "word": "star",
+      "translation": "星",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "⭐"
+    },
+    {
+      "word": "gray",
+      "translation": "灰色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "⬜"
+    },
+    {
+      "word": "pentagon",
+      "translation": "五边形",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blue",
+      "translation": "蓝色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "🔵"
+    },
+    {
+      "word": "square",
+      "translation": "正方形",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "⬜"
+    },
+    {
+      "word": "black",
+      "translation": "黑色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "⚫"
+    },
+    {
+      "word": "semicircle",
+      "translation": "半圆",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "green",
+      "translation": "绿色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "💚"
+    },
+    {
+      "word": "rectangle",
+      "translation": "矩形",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": "▭"
+    },
+    {
+      "word": "pink",
+      "translation": "粉色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "💗"
+    },
+    {
+      "word": "hexagon",
+      "translation": "六边形",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "purple",
+      "translation": "紫色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "🟣"
+    },
+    {
+      "word": "heart",
+      "translation": "心",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "❤️"
+    },
+    {
+      "word": "gold",
+      "translation": "黄金",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "🟨"
+    },
+    {
+      "word": "silver",
+      "translation": "银色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "🔘"
+    },
+    {
+      "word": "dark colors",
+      "translation": "深色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "light colors",
+      "translation": "浅色",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "one",
+      "translation": "一",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "1️⃣"
+    },
+    {
+      "word": "zero",
+      "translation": "零",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "0️⃣"
+    },
+    {
+      "word": "seven",
+      "translation": "七",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "7️⃣"
+    },
+    {
+      "word": "seventeen",
+      "translation": "十七",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "three",
+      "translation": "三",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "3️⃣"
+    },
+    {
+      "word": "thirteen",
+      "translation": "十三",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nine",
+      "translation": "九",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "9️⃣"
+    },
+    {
+      "word": "nineteen",
+      "translation": "十九",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "five",
+      "translation": "五",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "5️⃣"
+    },
+    {
+      "word": "fifteen",
+      "translation": "十五",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "eleven",
+      "translation": "十一",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "twelve",
+      "translation": "十二",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "one hundred",
+      "translation": "一百",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "one thousand",
+      "translation": "一千",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "two",
+      "translation": "二",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "2️⃣"
+    },
+    {
+      "word": "eight",
+      "translation": "八",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": "8️⃣"
+    },
+    {
+      "word": "eighteen",
+      "translation": "十八",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "four",
+      "translation": "四",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "4️⃣"
+    },
+    {
+      "word": "fourteen",
+      "translation": "十四",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ten",
+      "translation": "十",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "🔟"
+    },
+    {
+      "word": "twenty",
+      "translation": "二十",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "six",
+      "translation": "六",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 1,
+      "example": "",
+      "emoji": "6️⃣"
+    },
+    {
+      "word": "sixteen",
+      "translation": "十六",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "one million",
+      "translation": "一百万",
+      "phonetic": "",
+      "category": "colors-shapes-numbers",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Monday",
+      "translation": "星期一",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "daytime",
+      "translation": "白天",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nighttime",
+      "translation": "夜晚",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Tuesday",
+      "translation": "星期二",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Wednesday",
+      "translation": "星期三",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Thursday",
+      "translation": "星期四",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Friday",
+      "translation": "星期五",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Saturday",
+      "translation": "星期六",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Sunday",
+      "translation": "星期日",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "January",
+      "translation": "1月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "August",
+      "translation": "8月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "February",
+      "translation": "2月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "September",
+      "translation": "9月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "March",
+      "translation": "3月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "October",
+      "translation": "10月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "April",
+      "translation": "4月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Spring",
+      "translation": "春季",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": "🌸"
+    },
+    {
+      "word": "Winter",
+      "translation": "冬季",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": "⛄"
+    },
+    {
+      "word": "Fall",
+      "translation": "秋季",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": "🍂"
+    },
+    {
+      "word": "Summer",
+      "translation": "夏季",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": "☀️"
+    },
+    {
+      "word": "November",
+      "translation": "11月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "May",
+      "translation": "5月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "December",
+      "translation": "12月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "June",
+      "translation": "6月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "July",
+      "translation": "7月",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cloudy",
+      "translation": "多云",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sunny",
+      "translation": "阳光明媚",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rainy",
+      "translation": "多雨",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "stormy",
+      "translation": "暴风雨",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "icy",
+      "translation": "冰冷",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "windy",
+      "translation": "刮风",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "thunder and lightning",
+      "translation": "雷电",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "foggy",
+      "translation": "雾蒙蒙",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "rainbow",
+      "translation": "彩虹",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": "🌈"
+    },
+    {
+      "word": "cold",
+      "translation": "冷",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "snowy",
+      "translation": "白雪皑皑",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blizzard",
+      "translation": "暴风雪",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "frosty",
+      "translation": "结霜",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hot",
+      "translation": "热",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "blue skies",
+      "translation": "蓝天",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dry",
+      "translation": "干燥",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "hail",
+      "translation": "冰雹",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "puddles",
+      "translation": "水坑",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wet",
+      "translation": "湿",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "breezy",
+      "translation": "微风吹拂",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pitter",
+      "translation": "pitter",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "patter",
+      "translation": "图案",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "splash",
+      "translation": "飞溅",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "whoosh",
+      "translation": "呜呜",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "splish",
+      "translation": "splish",
+      "phonetic": "",
+      "category": "time-weather",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "princess",
+      "translation": "公主",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "queen",
+      "translation": "大床",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "servant",
+      "translation": "仆人",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "prince",
+      "translation": "王子",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "crown",
+      "translation": "皇冠",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": "👑"
+    },
+    {
+      "word": "king",
+      "translation": "国王",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "horse and carriage",
+      "translation": "马和马车",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "palace",
+      "translation": "宫殿",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cauldron",
+      "translation": "大锅",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wizard",
+      "translation": "向导",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "unicorn",
+      "translation": "独角兽",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "broomstick",
+      "translation": "扫帚柄",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wolf",
+      "translation": "狼",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": "🐺"
+    },
+    {
+      "word": "alien",
+      "translation": "外星人",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "beast",
+      "translation": "野兽",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cave",
+      "translation": "洞穴",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "fairy",
+      "translation": "仙女",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "witch",
+      "translation": "女巫",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wand",
+      "translation": "扫描杆",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "godmother",
+      "translation": "教母",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toad",
+      "translation": "蟾蜍",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "glass slipper",
+      "translation": "玻璃拖鞋",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mouse",
+      "translation": "鼠标",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": "🐭"
+    },
+    {
+      "word": "explorer",
+      "translation": "资源管理器",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "bad guy",
+      "translation": "坏人",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "cat",
+      "translation": "猫",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": "🐱"
+    },
+    {
+      "word": "superhero",
+      "translation": "超级英雄",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "tower",
+      "translation": "塔",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dinosaur",
+      "translation": "恐龙",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "beanstalk",
+      "translation": "豆茎",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mermaid",
+      "translation": "美人鱼",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "treasure",
+      "translation": "宝藏",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": "💎"
+    },
+    {
+      "word": "chest",
+      "translation": "胸部",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": "🫁"
+    },
+    {
+      "word": "parrot",
+      "translation": "鹦鹉",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": "🦜"
+    },
+    {
+      "word": "pirate",
+      "translation": "海盗",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "magic carpet",
+      "translation": "魔法地毯",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "lamp",
+      "translation": "灯",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": "💡"
+    },
+    {
+      "word": "giant",
+      "translation": "巨人",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "knight",
+      "translation": "骑士",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "shield",
+      "translation": "盾牌",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dragon",
+      "translation": "龙",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sword",
+      "translation": "剑",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "spy",
+      "translation": "间谍",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ghost",
+      "translation": "建立映像",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "castle",
+      "translation": "城堡",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": "🏰"
+    },
+    {
+      "word": "monster",
+      "translation": "怪物",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "armor",
+      "translation": "盔甲",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "genie",
+      "translation": "精灵",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "coins",
+      "translation": "金币",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "pirate ship",
+      "translation": "海盗船",
+      "phonetic": "",
+      "category": "story-time",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "In English the",
+      "translation": "在英语中，",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "symbols are",
+      "translation": "符号是",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "called",
+      "translation": "称为",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "letters",
+      "translation": "字母",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "dog",
+      "translation": "狗",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": "🐶"
+    },
+    {
+      "word": "We hear words as",
+      "translation": "我们听到的单词是",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "sounds",
+      "translation": "声音",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "symbols",
+      "translation": "符号",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Apple",
+      "translation": "苹果汁",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": "🍎"
+    },
+    {
+      "word": "means a",
+      "translation": "是指",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "grows on a tree",
+      "translation": "生长在树上",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "All words",
+      "translation": "所有单词",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "mean",
+      "translation": "平均值",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "something",
+      "translation": "某物",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "Words do",
+      "translation": "Words do",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "different jobs",
+      "translation": "不同的工作",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "in a sentence",
+      "translation": "在一个句子中",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "walk",
+      "translation": "走",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "draw",
+      "translation": "平局",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "seeing",
+      "translation": "视觉",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "jumping",
+      "translation": "跳跃",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "wet",
+      "translation": "湿",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "curly",
+      "translation": "卷曲",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "strong",
+      "translation": "强",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": "💪"
+    },
+    {
+      "word": "bouncy",
+      "translation": "蹦蹦跳跳",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "happy",
+      "translation": "开心",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": "😀"
+    },
+    {
+      "word": "tasting",
+      "translation": "味觉",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "girl",
+      "translation": "女孩",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": "👧"
+    },
+    {
+      "word": "tractor",
+      "translation": "拖拉机",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": "🚜"
+    },
+    {
+      "word": "moth",
+      "translation": "飞蛾",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "toad",
+      "translation": "蟾蜍",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 1,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "ice cream",
+      "translation": "冰淇淋",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": "🍦"
+    },
+    {
+      "word": "Can you find",
+      "translation": "你能找到",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "these",
+      "translation": "这些",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "nouns",
+      "translation": "名词",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "in this book",
+      "translation": "在这本书中",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "verbs",
+      "translation": "动词",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 2,
+      "example": "",
+      "emoji": ""
+    },
+    {
+      "word": "adjectives",
+      "translation": "形容词",
+      "phonetic": "",
+      "category": "wonderful-words",
+      "level": 3,
+      "example": "",
+      "emoji": ""
+    }
+  ],
+  "books": [
+    {
+      "title": "All in a day",
+      "slug": "all-in-a-day",
+      "description": "全部在一天内完成",
+      "level": 1,
+      "pages": [
+        {
+          "text": "Jack wakes up at 8 o’clock.",
+          "translation": "杰克8点钟醒来。"
+        },
+        {
+          "text": "Jack eats some oatmeal and a banana for breakfast.",
+          "translation": "杰克早餐吃了一些燕麦片和一根香蕉。"
+        },
+        {
+          "text": "Then Jack gets dressed.",
+          "translation": "然后杰克穿好衣服。"
+        },
+        {
+          "text": "His toy rabbit has food, too!",
+          "translation": "他的玩具兔子也有食物！"
+        },
+        {
+          "text": "At the end of the day, it’s time for a bath.",
+          "translation": "在一天结束时，是时候洗个澡了。"
+        },
+        {
+          "text": "Then it’s bedtime.",
+          "translation": "然后是睡觉时间。"
+        },
+        {
+          "text": "Jack and his rabbit like to snuggle at bedtime.",
+          "translation": "杰克和他的兔子喜欢在睡觉时依偎在一起。"
+        },
+        {
+          "text": "Do they build a den in the afternoon...",
+          "translation": "他们会在下午建造一个巢穴吗……"
+        },
+        {
+          "text": "or do they bake a cake?",
+          "translation": "还是他们会烤蛋糕？"
+        }
+      ]
+    },
+    {
+      "title": "Tink’s story",
+      "slug": "tink-s-story",
+      "description": "Tink的故事",
+      "level": 1,
+      "pages": [
+        {
+          "text": "Woof!",
+          "translation": "汪！"
+        },
+        {
+          "text": "Woof!",
+          "translation": "汪！"
+        },
+        {
+          "text": "Look who’s come to play ball with me.",
+          "translation": "看看是谁来和我打球的。"
+        },
+        {
+          "text": "Is it by the sleepy cat?",
+          "translation": "是昏昏欲睡的猫吗？"
+        },
+        {
+          "text": "Is it in the sandbox?",
+          "translation": "它在沙盒里吗？"
+        },
+        {
+          "text": "Where did it go?",
+          "translation": "它去了哪里？"
+        },
+        {
+          "text": "Is it on top of the hutch?",
+          "translation": "它在小屋顶上吗？"
+        },
+        {
+          "text": "Is it under the bench?",
+          "translation": "是在长凳下面吗？"
+        },
+        {
+          "text": "Yes!",
+          "translation": "可以！"
+        },
+        {
+          "text": "I’m a dog named Tink.",
+          "translation": "我是一只叫叮叮的狗。"
+        },
+        {
+          "text": "I love chasing my bouncy ball.",
+          "translation": "我喜欢追逐我的弹力球。"
+        }
+      ]
+    },
+    {
+      "title": "Let’s play school",
+      "slug": "let-s-play-school",
+      "description": "Let's play school",
+      "level": 1,
+      "pages": [
+        {
+          "text": "Little Ted walks to school with her dad.",
+          "translation": "小泰德和爸爸一起走路上学。"
+        },
+        {
+          "text": "Everyone sings a good morning song.",
+          "translation": "每个人都唱一首早安歌。"
+        },
+        {
+          "text": "Little Ted hangs up her coat and backpack.",
+          "translation": "小泰德挂上外套和背包。"
+        },
+        {
+          "text": "H e l l o Then it’s time to go home.",
+          "translation": "H e l l o然后是时候回家了。"
+        },
+        {
+          "text": "Little Ted has made some friends.",
+          "translation": "小泰德交了一些朋友。"
+        },
+        {
+          "text": "After playtime, Little Ted does number work.",
+          "translation": "玩耍结束后，小泰德做数字工作。"
+        },
+        {
+          "text": "Then it’s time for reading and writing.",
+          "translation": "然后是阅读和写作的时候了。"
+        },
+        {
+          "text": "B y e-b y e",
+          "translation": "B y e-b y e"
+        }
+      ]
+    },
+    {
+      "title": "Where will we go?",
+      "slug": "where-will-we-go",
+      "description": "我们要去哪里？",
+      "level": 2,
+      "pages": [
+        {
+          "text": "Daisy and Joe are going on a trip to Grandma’s house.",
+          "translation": "Daisy和Joe要去奶奶家旅行。"
+        },
+        {
+          "text": "What places might Daisy and Joe visit with Grandma?",
+          "translation": "Daisy和Joe可能会和奶奶一起去哪些地方？"
+        },
+        {
+          "text": "You choose.",
+          "translation": "你可以选择。"
+        },
+        {
+          "text": "carnival swimming pool duck pond aquarium zoo",
+          "translation": "嘉年华游泳池鸭池水族馆动物园"
+        }
+      ]
+    },
+    {
+      "title": "Let’s make up a story",
+      "slug": "let-s-make-up-a-story",
+      "description": "让我们编个故事",
+      "level": 1,
+      "pages": [
+        {
+          "text": "The beginning a superhero a brave knight Once upon a time...",
+          "translation": "开始一个超级英雄一个勇敢的骑士很久很久以前……"
+        },
+        {
+          "text": "What happens next?",
+          "translation": "接下来会发生什么？"
+        },
+        {
+          "text": "They live happily ever after in a magical palace with all their friends.",
+          "translation": "此后，他们与所有朋友幸福地生活在一座神奇的宫殿里。"
+        }
+      ]
+    }
+  ]
+}

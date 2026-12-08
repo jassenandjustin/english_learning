@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E0F7FA"/>
+  <!-- soap bar -->
+  <path d="M60 120 c0 -18 14 -28 34 -30 c14 -2 30 -2 44 0 c20 3 34 12 34 30 c0 20 -14 32 -34 34 c-14 2 -30 2 -44 0 c-20 -2 -34 -14 -34 -34 z" fill="#4ECDC4" stroke="#3BB3AA" stroke-width="4"/>
+  <!-- soap top -->
+  <ellipse cx="120" cy="92" rx="56" ry="14" fill="#6BD9D1" stroke="#3BB3AA" stroke-width="4"/>
+  <ellipse cx="120" cy="92" rx="34" ry="8" fill="#A7EDE8"/>
+  <!-- bubbles -->
+  <circle cx="52" cy="70" r="10" fill="none" stroke="#4ECDC4" stroke-width="4"/>
+  <circle cx="74" cy="44" r="14" fill="none" stroke="#4ECDC4" stroke-width="4"/>
+  <circle cx="182" cy="64" r="9" fill="none" stroke="#4ECDC4" stroke-width="4"/>
+  <circle cx="196" cy="96" r="13" fill="none" stroke="#4ECDC4" stroke-width="4"/>
+  <circle cx="150" cy="40" r="7" fill="none" stroke="#4ECDC4" stroke-width="4"/>
+  <!-- bubble highlights -->
+  <path d="M69 40 a7 7 0 0 1 6 -5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M192 90 a7 7 0 0 1 6 -5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>

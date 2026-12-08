@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E8F5E9"/>
+  <!-- head from behind -->
+  <circle cx="120" cy="72" r="34" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <path d="M88 66 a34 34 0 0 1 64 0 a32 32 0 0 0 -64 0" fill="#8D6748"/>
+  <!-- ears -->
+  <circle cx="86" cy="74" r="7" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="154" cy="74" r="7" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- body (rear view) -->
+  <path d="M78 118 c0 -14 12 -22 42 -22 c30 0 42 8 42 22 v54 c0 8 -6 14 -14 14 h-56 c-8 0 -14 -6 -14 -14 z" fill="#6BCB77" stroke="#57A861" stroke-width="4"/>
+  <!-- feet sticking out -->
+  <ellipse cx="100" cy="190" rx="12" ry="8" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <ellipse cx="140" cy="190" rx="12" ry="8" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- sitting lines -->
+  <path d="M60 168 q14 -8 28 -8 M152 168 q14 -8 28 -8" fill="none" stroke="#A5D6A7" stroke-width="4" stroke-linecap="round"/>
+</svg>

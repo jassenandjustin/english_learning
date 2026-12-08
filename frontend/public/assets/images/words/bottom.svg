@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FFF3E0"/>
+  <!-- sitting kid rear view -->
+  <circle cx="120" cy="64" r="32" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <path d="M90 60 a32 32 0 0 1 60 0 a30 30 0 0 0 -60 0" fill="#8D6748"/>
+  <!-- body -->
+  <path d="M84 106 c0 -12 10 -18 36 -18 c26 0 36 6 36 18 v40 c0 6 -4 10 -10 10 h-52 c-6 0 -10 -4 -10 -10 z" fill="#FF9F43" stroke="#E08A35" stroke-width="4"/>
+  <!-- bottom on ground -->
+  <path d="M76 148 h88 c10 0 16 8 14 18 c-2 12 -14 20 -30 20 h-56 c-16 0 -28 -8 -30 -20 c-2 -10 4 -18 14 -18 z" fill="#FF9F43" stroke="#E08A35" stroke-width="4"/>
+  <!-- legs out front -->
+  <rect x="88" y="182" width="20" height="34" rx="10" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <rect x="132" y="182" width="20" height="34" rx="10" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <!-- cushion -->
+  <ellipse cx="120" cy="204" rx="86" ry="14" fill="#F78FB3" opacity="0.35"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E3F2FD"/>
+  <!-- head -->
+  <ellipse cx="120" cy="110" rx="62" ry="66" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- hair -->
+  <path d="M58 104 a62 66 0 0 1 124 0 c-10 -12 -22 -16 -34 -14 c-8 -12 -26 -14 -36 -6 c-12 -10 -30 -8 -38 4 c-10 0 -12 8 -16 16 z" fill="#5D4037"/>
+  <!-- ears -->
+  <circle cx="58" cy="112" r="10" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="182" cy="112" r="10" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- eyes -->
+  <circle cx="100" cy="106" r="5.5" fill="#4A4A4A"/>
+  <circle cx="140" cy="106" r="5.5" fill="#4A4A4A"/>
+  <!-- smile -->
+  <path d="M106 128 q14 12 28 0" fill="none" stroke="#4A4A4A" stroke-width="4" stroke-linecap="round"/>
+  <!-- blush -->
+  <circle cx="84" cy="122" r="8" fill="#F78FB3" opacity="0.5"/>
+  <circle cx="156" cy="122" r="8" fill="#F78FB3" opacity="0.5"/>
+  <!-- neck + collar -->
+  <rect x="108" y="172" width="24" height="20" fill="#F2B183" stroke="#E3A875" stroke-width="4"/>
+  <path d="M76 196 c0 -8 8 -12 44 -12 c36 0 44 4 44 12 v14 h-88 z" fill="#4ECDC4" stroke="#3BB3AA" stroke-width="4"/>
+</svg>

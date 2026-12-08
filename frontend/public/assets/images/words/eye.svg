@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E8F5E9"/>
+  <!-- eye white -->
+  <path d="M40 120 c22 -44 138 -44 160 0 c-22 44 -138 44 -160 0 z" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="5"/>
+  <!-- iris -->
+  <circle cx="120" cy="120" r="38" fill="#4D96FF"/>
+  <!-- pupil -->
+  <circle cx="120" cy="120" r="19" fill="#23395B"/>
+  <!-- highlight -->
+  <circle cx="132" cy="108" r="7" fill="#FFFFFF"/>
+  <circle cx="112" cy="130" r="3.5" fill="#FFFFFF"/>
+  <!-- lashes -->
+  <path d="M56 84 l-12 -12 M86 66 l-8 -14 M120 60 l0 -16 M154 66 l8 -14 M184 84 l12 -12" stroke="#4A4A4A" stroke-width="5" stroke-linecap="round"/>
+</svg>

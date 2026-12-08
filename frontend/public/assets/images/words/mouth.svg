@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FFF0F5"/>
+  <!-- lips -->
+  <path d="M40 120 c20 -34 60 -34 80 -14 c20 -20 60 -20 80 14 c-20 40 -60 52 -80 52 c-20 0 -60 -12 -80 -52 z" fill="#FF6B6B" stroke="#E05252" stroke-width="4"/>
+  <!-- mouth interior -->
+  <path d="M62 126 c16 6 38 10 58 10 c20 0 42 -4 58 -10 c-10 30 -38 42 -58 42 c-20 0 -48 -12 -58 -42 z" fill="#C0392B"/>
+  <!-- upper teeth -->
+  <rect x="82" y="122" width="76" height="16" rx="7" fill="#FFFFFF"/>
+  <!-- tongue -->
+  <path d="M100 152 a20 14 0 0 1 40 0 a20 22 0 0 1 -40 0 z" fill="#F78FB3"/>
+  <!-- smile sparkles -->
+  <path d="M34 78 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#FFD93D"/>
+  <circle cx="206" cy="88" r="6" fill="#FFD93D"/>
+</svg>

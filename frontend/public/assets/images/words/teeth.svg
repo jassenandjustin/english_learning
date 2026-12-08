@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E3F2FD"/>
+  <!-- tooth -->
+  <path d="M76 74 c0 -16 14 -26 44 -26 c30 0 44 10 44 26 c0 36 -8 56 -16 72 c-5 10 -18 10 -23 0 l-5 -12 l-5 12 c-5 10 -18 10 -23 0 c-8 -16 -16 -36 -16 -72 z" fill="#FFFFFF" stroke="#B0C4DE" stroke-width="5"/>
+  <!-- face: eyes -->
+  <circle cx="106" cy="82" r="5" fill="#4A4A4A"/>
+  <circle cx="134" cy="82" r="5" fill="#4A4A4A"/>
+  <!-- face: smile -->
+  <path d="M108 98 q12 12 24 0" fill="none" stroke="#4A4A4A" stroke-width="4" stroke-linecap="round"/>
+  <!-- blush -->
+  <circle cx="96" cy="94" r="6" fill="#F78FB3" opacity="0.5"/>
+  <circle cx="144" cy="94" r="6" fill="#F78FB3" opacity="0.5"/>
+  <!-- sparkles -->
+  <path d="M52 60 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" fill="#FFD93D"/>
+  <path d="M186 128 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" fill="#FFD93D"/>
+</svg>

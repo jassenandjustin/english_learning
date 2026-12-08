@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E8F5E9"/>
+  <!-- pump -->
+  <rect x="112" y="34" width="20" height="12" rx="6" fill="#4A4A4A"/>
+  <rect x="112" y="46" width="20" height="14" fill="#4D96FF"/>
+  <!-- bottle cap -->
+  <rect x="104" y="58" width="36" height="16" rx="6" fill="#3B82C4"/>
+  <!-- bottle body -->
+  <path d="M96 74 h48 c10 0 16 8 16 18 v92 c0 10 -6 16 -16 16 h-48 c-10 0 -16 -6 -16 -16 v-92 c0 -10 6 -18 16 -18 z" fill="#6BCB77" stroke="#57A861" stroke-width="4"/>
+  <!-- label -->
+  <rect x="88" y="104" width="64" height="44" rx="10" fill="#FFFFFF" stroke="#57A861" stroke-width="3"/>
+  <!-- bubble on label -->
+  <circle cx="104" cy="122" r="7" fill="#D1F5D8"/>
+  <circle cx="124" cy="128" r="10" fill="#D1F5D8"/>
+  <circle cx="140" cy="118" r="6" fill="#D1F5D8"/>
+  <!-- bubbles -->
+  <circle cx="176" cy="60" r="9" fill="none" stroke="#6BCB77" stroke-width="4"/>
+  <circle cx="192" cy="86" r="12" fill="none" stroke="#6BCB77" stroke-width="4"/>
+  <circle cx="62" cy="52" r="7" fill="none" stroke="#6BCB77" stroke-width="4"/>
+</svg>

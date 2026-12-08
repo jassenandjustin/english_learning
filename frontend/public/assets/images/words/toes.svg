@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FDEEF4"/>
+  <!-- foot top view -->
+  <ellipse cx="120" cy="150" rx="62" ry="52" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- toes -->
+  <circle cx="74" cy="120" r="15" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="92" cy="98" r="16" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="120" cy="92" r="17" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="148" cy="100" r="16" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="170" cy="122" r="14" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- wiggle marks -->
+  <path d="M60 76 q6 -10 16 -12 M180 72 q4 10 0 20" fill="none" stroke="#F78FB3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M196 150 q10 0 16 6" fill="none" stroke="#F78FB3" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E3F2FD"/>
+  <!-- toothbrush handle -->
+  <rect x="36" y="124" width="150" height="24" rx="12" transform="rotate(-18 111 136)" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <!-- brush head -->
+  <rect x="140" y="78" width="70" height="30" rx="14" transform="rotate(-18 175 93)" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <!-- bristles -->
+  <rect x="146" y="62" width="60" height="12" rx="6" transform="rotate(-18 176 68)" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="3"/>
+  <!-- toothpaste wave -->
+  <path d="M158 88 c8 -12 20 -14 30 -6 c10 8 22 6 28 -4" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+  <!-- sparkle -->
+  <path d="M62 60 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#FFD93D"/>
+  <circle cx="96" cy="52" r="5" fill="#FFD93D"/>
+</svg>

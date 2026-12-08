@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FFF3E0"/>
+  <!-- palm -->
+  <ellipse cx="120" cy="152" rx="46" ry="40" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- fingers -->
+  <rect x="70" y="62" width="22" height="95" rx="11" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <rect x="96" y="48" width="22" height="105" rx="11" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <rect x="122" y="52" width="22" height="100" rx="11" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <rect x="148" y="66" width="22" height="88" rx="11" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- thumb -->
+  <rect x="36" y="106" width="22" height="62" rx="11" transform="rotate(-32 47 137)" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- knuckle line -->
+  <path d="M92 120 q28 14 56 0" fill="none" stroke="#E3A875" stroke-width="3" stroke-linecap="round"/>
+  <!-- motion sparks -->
+  <path d="M52 55 q4 -8 10 -10 M56 72 q-8 -4 -10 -12" fill="none" stroke="#FFB74D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M186 60 q6 -6 14 -6 M188 78 q8 2 12 10" fill="none" stroke="#FFB74D" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,71 @@
+services:
+  # ============ 数据库 ============
+  postgres:
+    image: postgres:16-alpine
+    container_name: elk-postgres
+    environment:
+      POSTGRES_USER: english
+      POSTGRES_PASSWORD: english
+      POSTGRES_DB: english_learning
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U english -d english_learning"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ============ 缓存 ============
+  redis:
+    image: redis:7-alpine
+    container_name: elk-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # ============ 后端 ============
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: elk-backend
+    environment:
+      DATABASE_URL: "postgresql://english:english@postgres:5432/english_learning?schema=public"
+      REDIS_URL: "redis://redis:6379/0"
+      JWT_SECRET_KEY: "dev-secret-change-me"
+      JWT_ALGORITHM: "HS256"
+      JWT_EXPIRE_MINUTES: "10080"
+      HOST: "0.0.0.0"
+      PORT: "8000"
+      DEBUG: "true"
+      STORAGE_DIR: "/app/uploads"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - backend_uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    command: ["sh", "start.sh"]
+
+  # ============ 前端 ============
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: elk-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  redis_data:
+  backend_uploads:

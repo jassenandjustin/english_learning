@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FDEEF4"/>
+  <!-- brush pad -->
+  <rect x="70" y="64" width="100" height="64" rx="20" fill="#F78FB3" stroke="#E56B9B" stroke-width="4"/>
+  <!-- bristles -->
+  <rect x="78" y="48" width="84" height="14" rx="7" fill="#FFD1E1" stroke="#E56B9B" stroke-width="3"/>
+  <line x1="94" y1="48" x2="94" y2="38" stroke="#E56B9B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="120" y1="48" x2="120" y2="36" stroke="#E56B9B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="146" y1="48" x2="146" y2="38" stroke="#E56B9B" stroke-width="3" stroke-linecap="round"/>
+  <!-- handle -->
+  <path d="M170 92 c18 0 30 12 30 30 c0 18 -14 30 -32 30 h-14 v-20 h12 c6 0 10 -4 10 -10 c0 -6 -4 -10 -10 -10 h-6 z" fill="#F78FB3" stroke="#E56B9B" stroke-width="4"/>
+  <!-- hearts -->
+  <path d="M64 140 c-4 -6 -14 -5 -14 4 c0 8 8 12 14 17 c6 -5 14 -9 14 -17 c0 -9 -10 -10 -14 -4 z" fill="#FFFFFF"/>
+  <path d="M52 186 c-3 -5 -12 -4 -12 3 c0 7 7 10 12 14 c5 -4 12 -7 12 -14 c0 -7 -9 -8 -12 -3 z" fill="#FDD8E8"/>
+</svg>

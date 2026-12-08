@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FDE8E8"/>
+  <!-- head -->
+  <circle cx="120" cy="62" r="30" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <path d="M92 58 a30 30 0 0 1 56 0 c-10 -6 -18 -12 -28 -12 c-10 0 -18 6 -28 12" fill="#8D6748"/>
+  <!-- eyes -->
+  <circle cx="110" cy="62" r="3.5" fill="#4A4A4A"/>
+  <circle cx="130" cy="62" r="3.5" fill="#4A4A4A"/>
+  <!-- smile -->
+  <path d="M112 72 q8 8 16 0" fill="none" stroke="#4A4A4A" stroke-width="3" stroke-linecap="round"/>
+  <!-- arms crossing on chest -->
+  <path d="M96 108 c-8 10 -6 24 8 30 M144 108 c8 10 6 24 -8 30" fill="none" stroke="#E3A875" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <!-- body -->
+  <path d="M88 100 c0 -10 10 -14 32 -14 c22 0 32 4 32 14 v46 c0 8 -6 12 -12 12 h-40 c-8 0 -12 -4 -12 -12 z" fill="#4ECDC4" stroke="#3BB3AA" stroke-width="4"/>
+  <!-- hands on chest -->
+  <circle cx="106" cy="128" r="12" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="134" cy="128" r="12" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- heart on chest -->
+  <path d="M120 140 c-4 -6 -14 -4 -14 3 c0 6 8 10 14 15 c6 -5 14 -9 14 -15 c0 -7 -10 -9 -14 -3 z" fill="#FF6B6B"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FDEEF4"/>
+  <!-- head -->
+  <circle cx="120" cy="120" r="62" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- curly hair -->
+  <path d="M58 110 a62 62 0 0 1 124 0 c-8 4 -14 2 -18 -4 c-6 8 -16 8 -22 2 c-4 8 -16 10 -22 4 c-6 8 -18 8 -24 2 c-6 6 -16 6 -22 0 c-6 4 -12 2 -16 -4 z" fill="#3B3B3B"/>
+  <circle cx="86" cy="70" r="10" fill="#3B3B3B"/>
+  <circle cx="120" cy="62" r="11" fill="#3B3B3B"/>
+  <circle cx="154" cy="70" r="10" fill="#3B3B3B"/>
+  <!-- face -->
+  <circle cx="100" cy="116" r="5.5" fill="#4A4A4A"/>
+  <circle cx="140" cy="116" r="5.5" fill="#4A4A4A"/>
+  <path d="M106 138 q14 12 28 0" fill="none" stroke="#4A4A4A" stroke-width="4" stroke-linecap="round"/>
+  <!-- shine -->
+  <path d="M186 44 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#FFD93D"/>
+</svg>

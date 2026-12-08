@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E8F5E9"/>
+  <!-- head -->
+  <circle cx="120" cy="80" r="34" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- hair -->
+  <path d="M88 74 a34 34 0 0 1 64 0 c-10 -8 -20 -14 -32 -14 c-12 0 -22 6 -32 14" fill="#8D6748"/>
+  <!-- eyes -->
+  <circle cx="108" cy="82" r="3.5" fill="#4A4A4A"/>
+  <circle cx="132" cy="82" r="3.5" fill="#4A4A4A"/>
+  <path d="M112 94 q8 6 16 0" fill="none" stroke="#4A4A4A" stroke-width="3" stroke-linecap="round"/>
+  <!-- neck highlighted -->
+  <rect x="106" y="110" width="28" height="26" fill="#F2B183" stroke="#E3A875" stroke-width="4"/>
+  <!-- shoulders / shirt -->
+  <path d="M64 170 c0 -26 24 -34 56 -34 c32 0 56 8 56 34 v10 h-112 z" fill="#FF6B6B" stroke="#E05252" stroke-width="4"/>
+  <!-- pointing arrows to neck -->
+  <path d="M88 122 q-16 -2 -22 -14 M88 130 q-18 4 -26 -6" fill="none" stroke="#FFB74D" stroke-width="5" stroke-linecap="round"/>
+</svg>

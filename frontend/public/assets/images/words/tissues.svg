@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FFF3E0"/>
+  <!-- tissue coming out -->
+  <path d="M78 78 c-14 6 -22 18 -24 32 c18 10 40 12 58 8 c16 -4 26 -14 28 -28 c-10 -10 -24 -16 -38 -14 c-6 -6 -16 -8 -24 2 z" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="4"/>
+  <!-- box front -->
+  <path d="M50 104 h140 v80 c0 8 -6 14 -14 14 h-112 c-8 0 -14 -6 -14 -14 z" fill="#F78FB3" stroke="#E56B9B" stroke-width="4"/>
+  <!-- box lid -->
+  <rect x="46" y="88" width="148" height="26" rx="8" fill="#F9AAC8" stroke="#E56B9B" stroke-width="4"/>
+  <ellipse cx="120" cy="92" rx="52" ry="10" fill="#FDD8E8" stroke="#E56B9B" stroke-width="4"/>
+  <!-- heart on box -->
+  <path d="M120 156 c-6 -10 -24 -8 -24 6 c0 12 12 18 24 26 c12 -8 24 -14 24 -26 c0 -14 -18 -16 -24 -6 z" fill="#FFFFFF"/>
+</svg>

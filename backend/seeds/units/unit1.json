@@ -1,0 +1,66 @@
+{
+  "number": 1,
+  "slug": "me-and-my-body",
+  "title": "Me and My Body",
+  "titleZh": "我的身体",
+  "category": "body",
+  "levelId": 1,
+  "words": [
+    { "word": "fingers", "translation": "手指", "sentence": "I have ten fingers.", "sentenceZh": "我有十根手指。" },
+    { "word": "thumb", "translation": "大拇指", "sentence": "My thumb is up!", "sentenceZh": "我竖起大拇指！" },
+    { "word": "foot", "translation": "脚", "sentence": "This is my foot.", "sentenceZh": "这是我的脚。" },
+    { "word": "leg", "translation": "腿", "sentence": "I jump with my legs.", "sentenceZh": "我用双腿跳。" },
+    { "word": "toes", "translation": "脚趾", "sentence": "Wiggle your toes!", "sentenceZh": "动动你的脚趾！" },
+    { "word": "bottom", "translation": "屁股", "sentence": "Sit on your bottom.", "sentenceZh": "坐在你的屁股上。" },
+    { "word": "back", "translation": "背部", "sentence": "My back is straight.", "sentenceZh": "我的背挺得直直的。" },
+    { "word": "chest", "translation": "胸口", "sentence": "Hands on your chest.", "sentenceZh": "手放在胸口上。" },
+    { "word": "mouth", "translation": "嘴巴", "sentence": "Open your mouth.", "sentenceZh": "张开你的嘴巴。" },
+    { "word": "teeth", "translation": "牙齿", "sentence": "Brush your teeth.", "sentenceZh": "刷刷你的牙齿。" },
+    { "word": "nose", "translation": "鼻子", "sentence": "My nose is small.", "sentenceZh": "我的鼻子小小的。" },
+    { "word": "arm", "translation": "手臂", "sentence": "Wave your arm!", "sentenceZh": "挥挥你的手臂！" },
+    { "word": "neck", "translation": "脖子", "sentence": "Touch your neck.", "sentenceZh": "摸摸你的脖子。" },
+    { "word": "eye", "translation": "眼睛", "sentence": "Close one eye.", "sentenceZh": "闭上一只眼睛。" },
+    { "word": "ear", "translation": "耳朵", "sentence": "I hear with my ears.", "sentenceZh": "我用耳朵听。" },
+    { "word": "face", "translation": "脸", "sentence": "Wash your face.", "sentenceZh": "洗洗你的脸。" },
+    { "word": "head", "translation": "头", "sentence": "Shake your head.", "sentenceZh": "摇摇头。" },
+    { "word": "hands", "translation": "手", "sentence": "Clap your hands!", "sentenceZh": "拍拍手！" },
+    { "word": "hair", "translation": "头发", "sentence": "My hair is black.", "sentenceZh": "我的头发是黑色的。" },
+    { "word": "soap", "translation": "香皂", "sentence": "Wash with soap.", "sentenceZh": "用香皂洗一洗。", "isExtension": true },
+    { "word": "tissues", "translation": "纸巾", "sentence": "Where are the tissues?", "sentenceZh": "纸巾在哪里？", "isExtension": true },
+    { "word": "shampoo", "translation": "洗发水", "sentence": "Shampoo for my hair.", "sentenceZh": "用洗发水洗头发。", "isExtension": true },
+    { "word": "sunblock", "translation": "防晒霜", "sentence": "Put on sunblock.", "sentenceZh": "涂上防晒霜。", "isExtension": true },
+    { "word": "toothbrush", "translation": "牙刷", "sentence": "My toothbrush is blue.", "sentenceZh": "我的牙刷是蓝色的。", "isExtension": true },
+    { "word": "hairbrush", "translation": "发刷", "sentence": "Where is my hairbrush?", "sentenceZh": "我的发刷在哪里？", "isExtension": true }
+  ],
+  "books": [
+    {
+      "title": "My Busy Body",
+      "titleZh": "我的忙碌身体",
+      "description": "Unit 1 · Me and My Body",
+      "pages": [
+        { "text": "Hello! This is my face.", "translation": "你好！这是我的脸。", "imageWord": "face" },
+        { "text": "I see with my eyes.", "translation": "我用眼睛看。", "imageWord": "eye" },
+        { "text": "I hear with my ears.", "translation": "我用耳朵听。", "imageWord": "ear" },
+        { "text": "I smell with my nose.", "translation": "我用鼻子闻。", "imageWord": "nose" },
+        { "text": "I eat with my mouth and teeth.", "translation": "我用嘴巴和牙齿吃东西。", "imageWord": "mouth" },
+        { "text": "I clap with my hands and fingers.", "translation": "我用手和手指拍拍手。", "imageWord": "hands" },
+        { "text": "I jump with my legs and feet.", "translation": "我用腿和脚跳一跳。", "imageWord": "leg" },
+        { "text": "I love my busy body!", "translation": "我爱我忙碌的身体！", "imageWord": "head" }
+      ]
+    },
+    {
+      "title": "Wash, Wash, Wash",
+      "titleZh": "洗刷刷",
+      "description": "Unit 1 · Me and My Body",
+      "pages": [
+        { "text": "Wash your hands with soap.", "translation": "用香皂洗洗手。", "imageWord": "soap" },
+        { "text": "Brush your teeth with your toothbrush.", "translation": "用牙刷刷刷牙。", "imageWord": "toothbrush" },
+        { "text": "Wash your hair with shampoo.", "translation": "用洗发水洗头发。", "imageWord": "shampoo" },
+        { "text": "Brush your hair with a hairbrush.", "translation": "用发刷梳梳头。", "imageWord": "hairbrush" },
+        { "text": "Clean your nose with a tissue.", "translation": "用纸巾擦擦鼻子。", "imageWord": "tissues" },
+        { "text": "Put on sunblock in the sun.", "translation": "在太阳下涂防晒霜。", "imageWord": "sunblock" },
+        { "text": "Now you are clean and happy!", "translation": "现在你又干净又开心！", "imageWord": "face" }
+      ]
+    }
+  ]
+}

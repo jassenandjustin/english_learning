@@ -1,0 +1,229 @@
+generator client {
+  provider             = "prisma-client-py"
+  interface            = "asyncio"
+  recursive_type_depth = 5
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ============ 用户系统 ============
+
+// 家长账号
+model User {
+  id           String          @id @default(uuid())
+  email        String          @unique
+  name         String
+  passwordHash String          @map("password_hash")
+  createdAt    DateTime        @default(now()) @map("created_at")
+
+  children         Child[]          @relation("UserChildren")
+  parentSettings   ParentSetting[]
+
+  @@map("users")
+}
+
+// 孩子档案
+model Child {
+  id         String   @id @default(uuid())
+  parentId   String   @map("parent_id")
+  name       String
+  age        Int
+  avatar     String   @default("🐱")
+  levelId    Int      @default(1) @map("level_id")
+  totalStars Int      @default(0) @map("total_stars")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  parent            User                @relation("UserChildren", fields: [parentId], references: [id], onDelete: Cascade)
+  level             Level               @relation(fields: [levelId], references: [levelId])
+  dailyTasks        DailyTask[]
+  learningRecords   LearningRecord[]
+  reviewWords       ReviewWord[]
+  parentSettings    ParentSetting[]
+  assessmentResults AssessmentResult[]
+
+  @@index([parentId])
+  @@map("children")
+}
+
+// 等级配置
+model Level {
+  levelId     Int    @id @map("level_id")
+  name        String
+  description String
+  minAge      Int    @map("min_age")
+  maxAge      Int    @map("max_age")
+
+  children Child[]
+  words    Word[]
+  books    Book[]
+
+  @@map("levels")
+}
+
+// ============ 学习内容 ============
+
+// 单词
+model Word {
+  id                String   @id @default(uuid())
+  word              String
+  translation       String
+  phonetic          String   @default("")
+  audioUrl          String   @default("") @map("audio_url")
+  imageUrl          String   @default("") @map("image_url")
+  category          String   @default("animals")
+  exampleText       String?  @map("example_text")
+  // 单元制学习：所属单元、是否扩展词、单元内顺序
+  unitNumber        Int?     @map("unit_number")
+  isExtension       Boolean  @default(false) @map("is_extension")
+  orderIndex        Int?     @map("order_index")
+  exampleTranslation String? @map("example_translation")
+  sentenceAudioUrl  String?  @map("sentence_audio_url")
+  levelId           Int      @map("level_id")
+
+  level       Level        @relation(fields: [levelId], references: [levelId])
+  reviewWords ReviewWord[]
+
+  @@unique([word, levelId])
+  @@index([category])
+  @@index([levelId])
+  @@index([unitNumber])
+  @@map("words")
+}
+
+// 绘本
+model Book {
+  id          String @id @default(uuid())
+  title       String
+  coverUrl    String @default("") @map("cover_url")
+  description String @default("")
+  levelId     Int    @map("level_id")
+  // 单元制学习：所属单元（单元配套绘本）
+  unitNumber  Int?   @map("unit_number")
+
+  level Level      @relation(fields: [levelId], references: [levelId])
+  pages BookPage[]
+
+  @@index([unitNumber])
+  @@map("books")
+}
+
+// 绘本页
+model BookPage {
+  id         String @id @default(uuid())
+  bookId     String @map("book_id")
+  pageNumber Int    @map("page_number")
+  imageUrl   String @default("") @map("image_url")
+  text       String
+  audioUrl   String @default("") @map("audio_url")
+  translation String @default("")
+
+  book Book @relation(fields: [bookId], references: [id], onDelete: Cascade)
+
+  @@unique([bookId, pageNumber])
+  @@map("book_pages")
+}
+
+// ============ 每日任务 ============
+
+model DailyTask {
+  id          String   @id @default(uuid())
+  childId     String   @map("child_id")
+  date        String   // YYYY-MM-DD，同一孩子同一天只有一份任务
+  totalStars  Int      @default(10) @map("total_stars")
+  earnedStars Int      @default(0) @map("earned_stars")
+  isCompleted Boolean  @default(false) @map("is_completed")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  child Child      @relation(fields: [childId], references: [id], onDelete: Cascade)
+  items TaskItem[]
+
+  @@unique([childId, date])
+  @@map("daily_tasks")
+}
+
+model TaskItem {
+  id          String    @id @default(uuid())
+  taskId      String    @map("task_id")
+  type        String    // word_listen | book_read | speaking | exercise
+  title       String
+  description String    @default("")
+  status      String    @default("pending") // pending | in_progress | completed
+  stars       Int       @default(2)
+  contentId   String?   @map("content_id")
+  contentType String?   @map("content_type")
+  completedAt DateTime? @map("completed_at")
+
+  task DailyTask @relation(fields: [taskId], references: [id], onDelete: Cascade)
+
+  @@map("task_items")
+}
+
+// ============ 学习记录 / 复习 / 分级 ============
+
+// 学习记录：每孩子每天一条
+model LearningRecord {
+  id              String   @id @default(uuid())
+  childId         String   @map("child_id")
+  date            String   // YYYY-MM-DD
+  durationMinutes Int      @default(0) @map("duration_minutes")
+  wordsLearned    Int      @default(0) @map("words_learned")
+  speakingCount   Int      @default(0) @map("speaking_count")
+  starsEarned     Int      @default(0) @map("stars_earned")
+
+  child Child @relation(fields: [childId], references: [id], onDelete: Cascade)
+
+  @@unique([childId, date])
+  @@map("learning_records")
+}
+
+// 复习词表
+model ReviewWord {
+  id             String    @id @default(uuid())
+  childId        String    @map("child_id")
+  wordId         String    @map("word_id")
+  wrongCount     Int       @default(0) @map("wrong_count")
+  lastReviewedAt DateTime? @map("last_reviewed_at")
+  dueDate        DateTime  @map("due_date")
+
+  child Child @relation(fields: [childId], references: [id], onDelete: Cascade)
+  word  Word  @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@unique([childId, wordId])
+  @@map("review_words")
+}
+
+// 分级测试结果（写入孩子学习档案）
+model AssessmentResult {
+  id             String   @id @default(uuid())
+  childId        String   @map("child_id")
+  score          Int
+  totalQuestions Int      @map("total_questions")
+  correctAnswers Int      @map("correct_answers")
+  assignedLevel  Int      @map("assigned_level")
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  child Child @relation(fields: [childId], references: [id], onDelete: Cascade)
+
+  @@index([childId])
+  @@map("assessment_results")
+}
+
+// ============ 家长端 ============
+
+model ParentSetting {
+  id                String   @id @default(uuid())
+  parentId          String   @map("parent_id")
+  childId           String   @map("child_id")
+  dailyLimitMinutes Int      @default(30) @map("daily_limit_minutes")
+  reminderEnabled   Boolean  @default(false) @map("reminder_enabled")
+  reminderTime      String   @default("19:00") @map("reminder_time")
+
+  parent User  @relation(fields: [parentId], references: [id], onDelete: Cascade)
+  child  Child @relation(fields: [childId], references: [id], onDelete: Cascade)
+
+  @@unique([parentId, childId])
+  @@map("parent_settings")
+}

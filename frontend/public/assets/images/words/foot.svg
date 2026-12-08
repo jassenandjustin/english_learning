@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E3F2FD"/>
+  <!-- ankle -->
+  <rect x="112" y="38" width="36" height="50" rx="16" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- foot -->
+  <path d="M112 82 h36 c30 0 44 20 44 44 c0 24 -16 38 -40 38 h-40 c-18 0 -26 -12 -26 -26 v-26 c0 -12 10 -20 26 -20 z" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- toes -->
+  <circle cx="118" cy="104" r="10" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="100" cy="118" r="9" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="94" cy="136" r="8" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <circle cx="96" cy="154" r="8" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- ground -->
+  <path d="M50 186 q60 -12 130 0" fill="none" stroke="#90CAF9" stroke-width="5" stroke-linecap="round"/>
+</svg>
