@@ -1,27 +1,40 @@
-单元词汇：
-   fingers
-   thumb
-   foot
-   leg
-   toes
-   bottom
-   back
-   chest
-   mouth
-   teeth
-   nose
-   arm
-   neck
-   eye
-   ear
-   face
-   head
-   hands
-   hair 
-扩展词汇：
-   soap
-   tissues
-   shampoo
-   sunblock
-   toothbrush
-   hairbrush
+单元词汇（Unit 1 · Me and My Body · 我的身体，27 个）：
+   head          头
+   hair          头发
+   face          脸
+   eye           眼睛
+   ear           耳朵
+   nose          鼻子
+   mouth         嘴巴
+   lips          嘴唇
+   teeth         牙齿
+   chin          下巴
+   neck          脖子
+   shoulder      肩膀
+   arm           手臂
+   elbow         手肘
+   wrist         手腕
+   hands         手
+   fingers       手指
+   thumb         大拇指
+   chest         胸口
+   belly         肚子
+   back          背部
+   bottom        屁股
+   leg           腿
+   knee          膝盖
+   ankle         脚踝
+   foot          脚
+   toes          脚趾
+
+扩展词汇（10 个，洗澡与护理用品）：
+   soap          香皂
+   shampoo       洗发水
+   toothbrush    牙刷
+   hairbrush     发刷
+   comb          梳子
+   towel         毛巾
+   sponge        海绵
+   tissues       纸巾
+   sunblock      防晒霜
+   nail clippers  指甲剪

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#F3E5F5"/>
+  <!-- comb body -->
+  <rect x="56" y="86" width="128" height="34" rx="14" fill="#FF8A65" stroke="#E5673F" stroke-width="4"/>
+  <!-- teeth -->
+  <g stroke="#E5673F" stroke-width="4" stroke-linecap="round">
+    <path d="M70 118 v34"/><path d="M84 118 v34"/><path d="M98 118 v34"/>
+    <path d="M112 118 v34"/><path d="M126 118 v34"/><path d="M140 118 v34"/>
+    <path d="M154 118 v34"/><path d="M168 118 v34"/>
+  </g>
+  <!-- shine -->
+  <path d="M74 100 h34" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <!-- hair strand -->
+  <path d="M40 200 q34 -18 68 0" fill="none" stroke="#8D6748" stroke-width="6" stroke-linecap="round"/>
+  <path d="M112 208 q34 -18 68 0" fill="none" stroke="#8D6748" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="198" cy="70" r="7" fill="#FFD93D"/>
+</svg>

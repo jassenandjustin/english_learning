@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E3F2FD"/>
+  <!-- thigh -->
+  <path d="M94 34 h52 v66 h-52 z" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <!-- knee -->
+  <ellipse cx="120" cy="112" rx="34" ry="26" fill="#F2B183" stroke="#E3A875" stroke-width="4"/>
+  <path d="M100 108 q20 8 40 0" fill="none" stroke="#E3A875" stroke-width="4" stroke-linecap="round"/>
+  <!-- shin -->
+  <path d="M94 128 h52 v62 c0 10 -6 16 -16 16 h-20 c-10 0 -16 -6 -16 -16 z" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <!-- sock -->
+  <path d="M92 176 h56 v14 c0 8 -6 14 -14 14 h-28 c-8 0 -14 -6 -14 -14 z" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="4"/>
+  <!-- bend arrow -->
+  <path d="M172 92 q14 16 8 34" fill="none" stroke="#FF9F43" stroke-width="6" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <path d="M176 130 l-4 14 14 -6 z" fill="#FF9F43"/>
+  <circle cx="58" cy="70" r="7" fill="#4ECDC4"/>
+</svg>

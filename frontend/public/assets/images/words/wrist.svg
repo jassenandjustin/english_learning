@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E8F5E9"/>
+  <!-- forearm -->
+  <path d="M96 40 h48 v78 h-48 z" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- sleeve -->
+  <path d="M92 44 h56 v26 h-56 z" fill="#FF6B6B" stroke="#E05252" stroke-width="4"/>
+  <!-- wrist band -->
+  <rect x="92" y="112" width="56" height="24" rx="8" fill="#FFD93D" stroke="#E59400" stroke-width="4"/>
+  <path d="M92 122 h56 M92 130 h56" stroke="#E59400" stroke-width="3"/>
+  <!-- hand -->
+  <path d="M92 132 h56 v28 c0 18 -12 30 -28 30 s-28 -12 -28 -30 z" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <path d="M104 150 v18 M120 150 v22 M136 150 v18" stroke="#E3A875" stroke-width="3" stroke-linecap="round"/>
+  <!-- arrows -->
+  <path d="M62 124 q14 -4 20 0 M58 140 q14 -2 22 4" fill="none" stroke="#4ECDC4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="186" cy="78" r="7" fill="#4ECDC4"/>
+</svg>

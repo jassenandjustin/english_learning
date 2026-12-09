@@ -422,11 +422,26 @@ BOOKS = [
 
 
 def _load_dk_data():
-    """读取 DK 提取数据（单词+绘本）。文件不存在则返回空集。"""
+    """读取 DK 提取数据（单词+绘本）。文件不存在则返回空集。
+
+    DK 原始数据里同一 (word, level) 会重复出现（同一页/跨页重复提取），
+    而 Word 表有 @@unique([word, levelId])，直接 create 会抛唯一约束错误、
+    导致整个种子脚本中断（后面的单元单词与单元绘本都写不进去）。
+    这里按 (word.lower(), level) 去重，保留首次出现的记录。
+    """
     p = Path(__file__).resolve().parent / "dk_data.json"
     if not p.exists():
         return {"words": [], "books": []}
-    return json.loads(p.read_text(encoding="utf-8"))
+    raw = json.loads(p.read_text(encoding="utf-8"))
+    seen: set[tuple[str, int]] = set()
+    words = []
+    for w in raw.get("words", []):
+        key = (w["word"].strip().lower(), int(w["level"]))
+        if key in seen:
+            continue
+        seen.add(key)
+        words.append(w)
+    return {"words": words, "books": raw.get("books", [])}
 
 
 def _load_units():
@@ -453,17 +468,37 @@ async def seed():
         )
     print(f"  ✓ 等级 ×{len(LEVELS)}")
 
-    # 单词：先清除旧记录（重新分类时 level 可能变化），再重新创建
+    # 单词：先清除旧记录（重新分类时 level 可能变化），再重新创建。
+    # Word 有 @@unique([word, levelId])，而基础词表与 DK 词表存在同词同级
+    # （如 Cat/cat、Eye/eye），直接 create 会抛唯一约束错误并中断整个脚本
+    # → 必须先按 (word.lower(), level) 去重。基础词表优先。
     await db.reviewword.delete_many()
     await db.word.delete_many()
+
+    seen_keys: set[tuple[str, int]] = set()
+
+    def _key(word: str, level: int) -> tuple[str, int]:
+        return (word.strip().lower(), int(level))
+
     created_words = 0
+    skipped_words = 0
     for w in WORDS:
         data = _word_data(*w)
+        k = _key(data["word"], data["levelId"])
+        if k in seen_keys:
+            skipped_words += 1
+            continue
+        seen_keys.add(k)
         await db.word.create(data=data)
         created_words += 1
     # 追加 DK 单词（emoji 图标，imageUrl 留空；audioUrl mock:// 由 download_audio 替换）
     dk = _load_dk_data()
     for w in dk["words"]:
+        k = _key(w["word"], w["level"])
+        if k in seen_keys:
+            skipped_words += 1
+            continue
+        seen_keys.add(k)
         await db.word.create(data={
             "word": w["word"],
             "translation": w["translation"],
@@ -475,7 +510,7 @@ async def seed():
             "levelId": w["level"],
         })
         created_words += 1
-    print(f"  ✓ 单词 ×{created_words}（含 DK {len(dk['words'])}）")
+    print(f"  ✓ 单词 ×{created_words}（含 DK，去重跳过 {skipped_words}）")
 
     # 单元单词：与旧词表大小写不敏感去重（如 eye 与 Eye 视为同一个词）
     units = _load_units()
@@ -574,25 +609,34 @@ async def seed():
             created_pages += 1
         created_books += 1
     # 单元绘本：每页配单词插画（/assets/images/words/{slug}.svg）
+    # 已存在则同步内容（改过 seed 数据后重跑可生效），避免旧的残缺页留存
+    synced_unit_books = 0
     for unit in units:
         unum = unit["number"]
         for b in unit.get("books", []):
-            existing = await db.book.find_first(where={"title": b["title"]})
-            if existing:
-                # 旧部署可能已存在但未标记单元归属
-                await db.book.update(where={"id": existing.id}, data={"unitNumber": unum})
-                continue
-            first_img = b["pages"][0]["imageWord"] if b.get("pages") else ""
-            new_book = await db.book.create(data={
+            pages = b.get("pages", [])
+            first_img = pages[0]["imageWord"] if pages else ""
+            book_data = {
                 "title": b["title"],
                 "description": b.get("description", ""),
                 "coverUrl": f"/assets/images/words/{first_img}.svg" if first_img else "",
                 "levelId": unit.get("levelId", 1),
                 "unitNumber": unum,
-            })
-            for idx, p in enumerate(b.get("pages", []), start=1):
+            }
+            existing = await db.book.find_first(where={"title": b["title"]})
+            if existing:
+                await db.book.update(where={"id": existing.id}, data=book_data)
+                # 清掉旧页后整本重写，保证页数与最新 JSON 一致
+                await db.bookpage.delete_many(where={"bookId": existing.id})
+                book_id = existing.id
+                synced_unit_books += 1
+            else:
+                new_book = await db.book.create(data=book_data)
+                book_id = new_book.id
+                created_books += 1
+            for idx, p in enumerate(pages, start=1):
                 await db.bookpage.create(data={
-                    "bookId": new_book.id,
+                    "bookId": book_id,
                     "pageNumber": idx,
                     "text": p["text"],
                     "translation": p["translation"],
@@ -600,8 +644,7 @@ async def seed():
                     "imageUrl": f"/assets/images/words/{p['imageWord']}.svg",
                 })
                 created_pages += 1
-            created_books += 1
-    print(f"  ✓ 绘本 ×{created_books}（含 DK {len(dk['books'])}），页 ×{created_pages}")
+    print(f"  ✓ 绘本 新建 {created_books}（含 DK {len(dk['books'])}）/ 同步单元绘本 {synced_unit_books}，页 ×{created_pages}")
 
     await db.disconnect()
     print("✅ 种子数据写入完成")

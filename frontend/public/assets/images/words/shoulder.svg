@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FDE8E8"/>
+  <!-- 头 -->
+  <circle cx="120" cy="58" r="26" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <path d="M94 54 a26 26 0 0 1 52 0 c-9 -8 -17 -12 -26 -12 s-17 4 -26 12" fill="#8D6748"/>
+  <circle cx="111" cy="58" r="3.2" fill="#4A4A4A"/>
+  <circle cx="129" cy="58" r="3.2" fill="#4A4A4A"/>
+  <path d="M113 68 q7 5 14 0" fill="none" stroke="#4A4A4A" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- 脖子 -->
+  <rect x="108" y="80" width="24" height="22" fill="#F2B183" stroke="#E3A875" stroke-width="4"/>
+  <!-- 身体：圆肩轮廓 -->
+  <path d="M120 100
+           c-34 0 -56 14 -62 42
+           l-4 34 q42 14 66 14
+           q24 0 66 -14
+           l-4 -34
+           c-6 -28 -28 -42 -62 -42 z"
+        fill="#4ECDC4" stroke="#3BB3AA" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 左肩高亮 -->
+  <path d="M120 100 c-34 0 -56 14 -62 42 l-2 16 q32 -22 64 -22 z" fill="#FFB74D" stroke="#E59400" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 右肩高亮 -->
+  <path d="M120 100 c34 0 56 14 62 42 l2 16 q-32 -22 -64 -22 z" fill="#FFB74D" stroke="#E59400" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 指向左肩的箭头 -->
+  <path d="M30 132 q16 8 22 20 M22 116 q18 4 28 14" fill="none" stroke="#FFB74D" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="206" cy="150" r="7" fill="#FFD93D"/>
+</svg>

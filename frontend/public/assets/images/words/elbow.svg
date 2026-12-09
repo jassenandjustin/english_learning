@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#FFF8E1"/>
+  <!-- upper arm -->
+  <path d="M58 54 c26 -14 50 -2 54 26 l10 56 h-44 z" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- sleeve -->
+  <path d="M56 60 c24 -12 46 -2 50 22 l-46 10 z" fill="#4D96FF" stroke="#3B82C4" stroke-width="4"/>
+  <!-- bent elbow -->
+  <circle cx="104" cy="136" r="30" fill="#F2B183" stroke="#E3A875" stroke-width="4"/>
+  <!-- forearm -->
+  <path d="M110 150 c22 8 34 26 34 48 v16 h-40 v-20 c0 -16 -6 -28 -18 -36 z" fill="#F9C9A3" stroke="#E3A875" stroke-width="4"/>
+  <!-- bend arrow -->
+  <path d="M150 76 q26 20 28 52" fill="none" stroke="#FF9F43" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <path d="M172 120 l10 12 -16 4 z" fill="#FF9F43"/>
+  <circle cx="196" cy="56" r="7" fill="#FFD93D"/>
+</svg>

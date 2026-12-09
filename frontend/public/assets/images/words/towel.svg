@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="48" fill="#E0F7FA"/>
+  <!-- folded towel -->
+  <path d="M48 88 h144 v70 c0 8 -6 14 -14 14 h-116 c-8 0 -14 -6 -14 -14 z" fill="#4DB6E2" stroke="#2E93C0" stroke-width="4"/>
+  <!-- fold line -->
+  <path d="M48 112 h144" stroke="#2E93C0" stroke-width="4"/>
+  <!-- stripe -->
+  <path d="M48 148 h144" stroke="#FFFFFF" stroke-width="8"/>
+  <!-- hanging ends -->
+  <path d="M56 172 v18 M184 172 v18" stroke="#2E93C0" stroke-width="6" stroke-linecap="round"/>
+  <!-- snowflake / clean -->
+  <path d="M188 44 v22 M177 55 h22 M180 47 l16 16 M196 47 l-16 16" stroke="#4ECDC4" stroke-width="4" stroke-linecap="round"/>
+  <!-- droplets -->
+  <path d="M44 62 q8 12 0 18 q-8 -6 0 -18 z" fill="#4ECDC4"/>
+  <circle cx="60" cy="46" r="5" fill="#4ECDC4"/>
+  <circle cx="196" cy="140" r="6" fill="#FFD93D"/>
+</svg>
